@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Shellport</title>
+<link rel="stylesheet" href="/join/xterm.css">
+<link rel="stylesheet" href="/join/viewer.css">
+</head>
+<body>
+<header>
+  <span class="brand">Shellport</span>
+  <span class="status"><i id="dot" class="dot wait"></i><span id="status">…</span></span>
+  <span class="spacer"></span>
+  <a id="open-app" class="open" href="#" hidden></a>
+</header>
+<main>
+  <div id="message" class="message" hidden></div>
+  <div id="stage"><div id="term" role="application"></div></div>
+</main>
+<footer id="note"></footer>
+<script src="/join/xterm.js"></script>
+<script src="/join/share-core.js"></script>
+<script src="/join/viewer.js"></script>
+</body>
+</html>

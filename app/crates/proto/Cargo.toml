@@ -1,0 +1,9 @@
+[package]
+name = "shellport-proto"
+version = "1.0.0"
+edition = "2021"
+description = "Wire types shared by the Shellport client and the Shellport sync server"
+license = "MIT"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }

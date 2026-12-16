@@ -1,0 +1,15 @@
+# Not built and not part of the app: this package only names the upstream
+# version that app/vendor/ is based on, so `cargo audit` on its Cargo.lock
+# reports security advisories for it (the vendored copy itself is a path
+# dependency, which the audit of app/Cargo.lock does not cover).
+# Change the version here whenever the copy is moved to a newer base.
+[package]
+name = "audit-vendored"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+vt100 = "=0.15.2"
+
+[workspace]

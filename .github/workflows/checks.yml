@@ -1,0 +1,70 @@
+name: Weitere Prüfungen
+
+# Prüft die Begleitdateien: Workflows, Shell-Skripte, Python-Skripte und das
+# Server-Image. Ergänzt Tests und Sicherheit.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  workflows-lint:
+    name: GitHub-Workflows prüfen (actionlint)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: raven-actions/actionlint@v2
+        with:
+          fail_on_error: true
+
+  shell-lint:
+    name: Shell-Skripte prüfen (shellcheck)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: shellcheck auf alle .sh-Dateien
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y shellcheck
+          find . -path ./app/target -prune -o -path ./app/vendor -prune -o -name '*.sh' -print0 \
+            | xargs -0 shellcheck --severity=error
+
+  python-lint:
+    name: Python-Skripte prüfen (ruff)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install ruff
+      - run: ruff check .github/scripts
+
+  readme-check:
+    name: README-Galerie und Download-Tabelle prüfen
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    steps:
+      - uses: actions/checkout@v7
+      - name: Galerie-Dateien vorhanden
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, sys
+          items = json.loads(pathlib.Path("docs/screenshots/gallery.json").read_text(encoding="utf-8"))
+          missing = [i["file"] for i in items if not pathlib.Path("docs/screenshots", i["file"]).exists()]
+          if missing:
+              sys.exit(f"Fehlende Screenshots: {missing}")
+          print(f"{len(items)} Screenshots gefunden.")
+          PY
+
+  server-image:
+    name: Server-Image baut sich
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Docker-Image bauen (ohne Veröffentlichung)
+        run: docker build -f app/server/Dockerfile -t shellport-server:ci app

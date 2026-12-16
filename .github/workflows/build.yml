@@ -1,0 +1,184 @@
+name: Build
+
+# Baut das Programm für Windows und Linux und legt die Dateien als
+# Download (Artifact) bereit.
+#
+# Von Hand gestartet mit "release" = true entstehen außerdem die Installer
+# (Setup-exe und MSI für Windows, deb, rpm und tar.gz für Linux) und ein
+# GitHub-Release v<Version aus Cargo.toml> mit dem Text aus
+# .github/release-notes/<Version>.md. Die Installer sind dabei nicht mit dem
+# Release-Schlüssel signiert; Updates über den eigenen Server gehen weiter
+# über release.ps1. Ein Release, das es schon gibt, wird nicht überschrieben.
+# Mit "from_run" (und "release" = true) wird nichts neu gebaut: das Release
+# entsteht aus den Installern eines früheren Laufs.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      release:
+        description: "Installer bauen und das GitHub-Release anlegen"
+        type: boolean
+        default: false
+      from_run:
+        description: "Nur das Release anlegen, mit den Installern aus diesem früheren Lauf (Run-ID; leer = neu bauen)"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+# das Programm liegt im Ordner app/
+defaults:
+  run:
+    working-directory: app
+
+jobs:
+  build-windows:
+    name: Windows-Programm bauen
+    if: github.event_name != 'workflow_dispatch' || inputs.from_run == ''
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: app
+      - run: cargo build --release -p shellport --locked
+      - uses: actions/upload-artifact@v7
+        with:
+          name: shellport-windows-x86_64
+          path: app/target/release/shellport.exe
+          if-no-files-found: error
+
+  build-linux:
+    name: Linux-Programm bauen
+    if: github.event_name != 'workflow_dispatch' || inputs.from_run == ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Systempakete für Fenster/GTK installieren
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libgtk-3-dev libxkbcommon-dev libwayland-dev \
+            libx11-dev libxcursor-dev libxrandr-dev libxi-dev libgl1-mesa-dev pkg-config
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: app
+      - run: cargo build --release -p shellport --locked
+      - uses: actions/upload-artifact@v7
+        with:
+          name: shellport-linux-x86_64
+          path: app/target/release/shellport
+          if-no-files-found: error
+
+  build-server:
+    name: Sync-Server bauen
+    if: github.event_name != 'workflow_dispatch' || inputs.from_run == ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: app
+      - run: cargo build --release -p shellport-server --locked
+      - uses: actions/upload-artifact@v7
+        with:
+          name: shellport-server-linux-x86_64
+          path: app/target/release/shellport-server
+          if-no-files-found: error
+
+  installer-windows:
+    name: Windows-Installer bauen (Setup und MSI)
+    if: github.event_name == 'workflow_dispatch' && inputs.release && inputs.from_run == ''
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Setup-exe und MSI
+        shell: pwsh
+        run: ./build-release.ps1 -VerifyMsi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installer-windows
+          path: |
+            app/dist/Shellport-Setup-*.exe
+            app/dist/Shellport-*.msi
+          if-no-files-found: error
+
+  installer-linux:
+    name: Linux-Pakete bauen (deb, rpm, tar.gz)
+    if: github.event_name == 'workflow_dispatch' && inputs.release && inputs.from_run == ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Systempakete (Compiler, Fenster-Bibliotheken, deb- und rpm-Packer)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libgtk-3-dev libxkbcommon-dev libwayland-dev \
+            libx11-dev libxcursor-dev libxrandr-dev libxi-dev libgl1-mesa-dev pkg-config
+          sudo bash ./linux/setup-build-tools.sh --system
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Zig und cargo-zigbuild (läuft dann ab glibc 2.31)
+        run: bash ./linux/setup-build-tools.sh
+      - uses: Swatinem/rust-cache@v2
+      - name: Pakete bauen
+        run: bash ./build-linux.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installer-linux
+          path: |
+            app/dist/*.deb
+            app/dist/*.rpm
+            app/dist/*.tar.gz
+          if-no-files-found: error
+
+  release:
+    name: GitHub-Release anlegen
+    needs: [installer-windows, installer-linux]
+    if: >-
+      always() && github.event_name == 'workflow_dispatch' && inputs.release &&
+      ((needs.installer-windows.result == 'success' && needs.installer-linux.result == 'success') || inputs.from_run != '')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer aus diesem Lauf
+        if: inputs.from_run == ''
+        uses: actions/download-artifact@v4
+        with:
+          path: app/dist
+          pattern: installer-*
+          merge-multiple: true
+      - name: Installer aus dem Lauf ${{ inputs.from_run }}
+        if: inputs.from_run != ''
+        uses: actions/download-artifact@v4
+        with:
+          path: app/dist
+          pattern: installer-*
+          merge-multiple: true
+          run-id: ${{ inputs.from_run }}
+          github-token: ${{ github.token }}
+      - name: Release mit allen Installern
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n1)
+          notes="../.github/release-notes/$version.md"   # this step runs in app/
+          if [ ! -f "$notes" ]; then
+            echo "::error file=$notes::Die Release-Hinweise $notes fehlen."
+            exit 1
+          fi
+          if gh release view "v$version" >/dev/null 2>&1; then
+            echo "::error::Das Release v$version gibt es schon; es wird nicht überschrieben."
+            exit 1
+          fi
+          ls -l dist
+          gh release create "v$version" dist/* --target "$GITHUB_SHA" --title "Shellport $version" --notes-file "$notes"
+          echo "### Shellport $version veröffentlicht" >> "$GITHUB_STEP_SUMMARY"
+          echo "https://github.com/$GITHUB_REPOSITORY/releases/tag/v$version" >> "$GITHUB_STEP_SUMMARY"

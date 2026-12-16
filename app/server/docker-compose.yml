@@ -1,0 +1,74 @@
+# Shellport sync server
+#
+#   cp .env.example .env        # then edit .env
+#   docker compose up -d --build
+#
+# With HTTPS through Caddy (automatic Let's Encrypt certificate):
+#   set SHELLPORT_DOMAIN, SHELLPORT_TRUST_PROXY=true and
+#   SHELLPORT_PUBLISH=127.0.0.1:18080 in .env, then
+#   docker compose --profile https up -d --build
+
+services:
+  shellport:
+    build:
+      context: ..
+      dockerfile: server/Dockerfile
+    image: shellport-server:latest
+    container_name: shellport-server
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      SHELLPORT_BIND: 0.0.0.0:8080
+      SHELLPORT_DATA_DIR: /data
+      SHELLPORT_RELEASES_DIR: /releases
+    volumes:
+      - shellport_data:/data
+      - ./releases:/releases:ro
+    ports:
+      # port on this machine (18080 unless .env says otherwise) -> server
+      - "${SHELLPORT_PUBLISH:-18080}:8080"
+    # the server needs nothing but its data folder: no root, no new rights,
+    # a read-only system, a few limits
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m,mode=1777
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 256
+    mem_limit: 1g
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  caddy:
+    image: caddy:2
+    profiles: ["https"]
+    restart: unless-stopped
+    depends_on:
+      - shellport
+    environment:
+      DOMAIN: ${SHELLPORT_DOMAIN:-localhost}
+    ports:
+      - "80:80"
+      - "443:443"
+    cap_drop:
+      - ALL
+    cap_add:
+      - NET_BIND_SERVICE
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 512
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  shellport_data:
+  caddy_data:
+  caddy_config:

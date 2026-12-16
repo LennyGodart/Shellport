@@ -1,0 +1,13 @@
+# Windows GNU toolchain without a separate MinGW installation:
+# rustc needs a `dlltool` to create import libraries for crates that link
+# Windows DLLs with raw-dylib (windows-sys 0.61, getrandom 0.4, ...). GNU
+# dlltool needs the GNU assembler, which the Rust toolchain does not ship.
+# tools/dlltool is a small pure-Rust replacement. Build it once and put it on
+# the PATH:
+#
+#   cargo install --path tools/dlltool
+#
+# Only applies to x86_64-pc-windows-gnu. The usual MSVC toolchain on Windows,
+# Linux and Docker do not need it.
+[target.x86_64-pc-windows-gnu]
+rustflags = ["-C", "dlltool=shellport-dlltool"]

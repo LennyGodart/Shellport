@@ -1,0 +1,48 @@
+# ----- Rust build output -------------------------------------------------------
+# the target folders of every crate (app, tools/dlltool, vendor/*)
+target/
+**/*.rs.bk
+*.pdb
+
+# Cargo.lock is NOT ignored: Shellport is a program, and the lock file pins
+# the exact dependency versions its builds (and the server's Docker build) use.
+
+# ----- release output (rebuilt by build-linux.sh and the Windows build) --------
+app/dist/
+app/server/releases/
+app/tools/bin/
+app/shots/
+
+# ----- server data and secrets -------------------------------------------------
+app/server/data/
+.env
+# release signing keys (shellport --gen-release-key) must never be committed
+*.key
+
+# leftovers of a self-replacing update
+*.update-probe
+*.old.exe
+
+# ----- local work files (large, not part of the app) -------------------------
+/app.zip
+/agent-session.jsonl
+/build-activity.log
+/craft.json
+/feed.json
+/usage.json
+/inbox/
+/pinned/
+/capture/
+/checks/
+# local notes and screenshots
+/investigation.cany/
+/attachments/
+/reference/
+
+# ----- editors and operating systems -------------------------------------------
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db

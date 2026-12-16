@@ -1,0 +1,27 @@
+{$DOMAIN} {
+	encode gzip
+
+	# only the server's own pages and API pass, with a size limit; the
+	# server adds the security headers itself
+	request_body {
+		max_size 40MB
+	}
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		-Server
+	}
+
+	reverse_proxy shellport:8080 {
+		# long-poll sync requests stay open up to ~30 s
+		transport http {
+			read_timeout 90s
+			dial_timeout 5s
+		}
+	}
+
+	# a short line per request without secrets (no bodies, no tokens)
+	log {
+		output stderr
+		format console
+	}
+}

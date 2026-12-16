@@ -1,0 +1,1313 @@
+# English<TAB>German, one text per line (\n for a line break; {places} stay)
+This rule needs a host, ports and (for local/remote) a destination.	Diese Regel braucht einen Host, Ports und (bei lokal/remote) ein Ziel.
+The rule's host no longer exists.	Der Host dieser Regel existiert nicht mehr.
+Starting…	Startet…
+{va} synced items could not be decrypted and were skipped.	{va} synchronisierte Einträge ließen sich nicht entschlüsseln und wurden übersprungen.
+The session expired, please sign in again.	Die Sitzung ist abgelaufen, bitte melde dich neu an.
+Signed in. Your vault now syncs end-to-end encrypted.	Angemeldet. Dein Tresor wird jetzt Ende-zu-Ende-verschlüsselt synchronisiert.
+Signed out. Your data stays on this device.	Abgemeldet. Deine Daten bleiben auf diesem Gerät.
+with invite code	mit Einladungscode
+Not reachable: {e}	Nicht erreichbar: {e}
+Set an update server (or sign in to your sync server) first.	Trag zuerst einen Update-Server ein (oder melde dich an deinem Sync-Server an).
+Checking for updates…	Suche nach Updates…
+Shellport {va} is out, but this copy sits in a folder it cannot write to ({vb}). Install the new version there by hand.	Shellport {va} ist erschienen, aber diese Kopie liegt in einem Ordner ohne Schreibrecht ({vb}). Installiere die neue Version dort von Hand.
+Downloading version {va}…	Lade Version {va} herunter…
+Version {va} is available.	Version {va} ist verfügbar.
+Shellport {va} is up to date.	Shellport {va} ist aktuell.
+Update check failed: {e}	Update-Prüfung fehlgeschlagen: {e}
+Installing the update…	Installiere das Update…
+Could not start the installer: {e}	Der Installer ließ sich nicht starten: {e}
+Download failed: {e}	Download fehlgeschlagen: {e}
+Enter your password in the system dialog to install the update…	Gib dein Passwort im Systemdialog ein, um das Update zu installieren…
+Update installed. Shellport starts again…	Update installiert. Shellport startet neu…
+Update installed. Start Shellport again to use it ({e}).	Update installiert. Starte Shellport neu, um es zu nutzen ({e}).
+Settings	Einstellungen
+Vaults	Tresore
+New tab	Neuer Tab
+Local terminal	Lokales Terminal
+Serial port…	Serieller Port…
+Telnet…	Telnet…
+Join shared session…	Geteilter Sitzung beitreten…
+Installing…	Installiere…
+Updating…	Aktualisiere…
+Update	Update
+Install Shellport {va}	Shellport {va} installieren
+Sync is off: sign in to your Shellport server in Settings	Sync ist aus: melde dich in den Einstellungen an deinem Shellport-Server an
+Hosts	Hosts
+Keychain	Schlüsselbund
+Port Forwarding	Port-Weiterleitung
+Snippets	Snippets
+Known Hosts	Bekannte Hosts
+Logs	Protokolle
+Side panel: themes, font, snippets, history	Seitenleiste: Farbschemata, Schrift, Snippets, Verlauf
+Type an address like user@server or user@server:2222	Gib eine Adresse wie user@server oder user@server:2222 ein
+Reconnecting…	Verbinde neu…
+A serial port or a joined session cannot be opened a second time.	Ein serieller Port oder eine beigetretene Sitzung lässt sich nicht ein zweites Mal öffnen.
+Host key changed!	Host-Schlüssel geändert!
+Unknown host	Unbekannter Host
+The key of {host} differs from the saved one. This happens when a server is reinstalled, but it can also mean someone intercepts the connection.	Der Schlüssel von {host} weicht vom gespeicherten ab. Das passiert, wenn ein Server neu installiert wurde, kann aber auch heißen, dass jemand die Verbindung abfängt.
+{host} is not in your known hosts yet. Compare the fingerprint with the one the server's administrator gave you.	{host} ist noch nicht unter deinen bekannten Hosts. Vergleiche den Fingerabdruck mit dem, den dir der Administrator des Servers gegeben hat.
+The host offered a certificate, but {problem}.	Der Host hat ein Zertifikat vorgelegt, aber {problem}.
+it is not a host certificate	es ist kein Host-Zertifikat
+no authority you trust for this host signed it	keine Zertifizierungsstelle, der du für diesen Host vertraust, hat es signiert
+it is not valid yet	es ist noch nicht gültig
+it has expired	es ist abgelaufen
+its signature is not valid	seine Signatur ist ungültig
+it is made out for {names}, not for {address}	es ist für {names} ausgestellt, nicht für {address}
+it carries options Shellport does not know	es enthält Optionen, die Shellport nicht kennt
+Replace key and connect	Schlüssel ersetzen und verbinden
+Add and continue	Hinzufügen und fortfahren
+Continue once	Einmal fortfahren
+Strict host key checking is on for this host.	Für diesen Host ist die strikte Schlüsselprüfung an.
+Cancel	Abbrechen
+Continue	Weiter
+With sync on, it is removed from your other devices too.	Mit Sync wird es auch auf deinen anderen Geräten entfernt.
+Delete	Löschen
+Serial connection	Serielle Verbindung
+Port	Port
+or type it, e.g. COM3	oder eintippen, z. B. COM3
+Baud rate	Baudrate
+No serial ports were found on this computer.	Auf diesem Computer wurden keine seriellen Ports gefunden.
+Connect	Verbinden
+Telnet connection	Telnet-Verbindung
+Address	Adresse
+Run snippet on hosts	Snippet auf Hosts ausführen
+Run on {va} host(s)	Auf {va} Host(s) ausführen
+No snippets yet; add some under Snippets.	Noch keine Snippets; leg welche unter Snippets an.
+Run	Ausführen
+Paste	Einfügen
+Close	Schließen
+Install public key on a host	Öffentlichen Schlüssel auf einem Host installieren
+Adds the key to ~/.ssh/authorized_keys on the host, so it can sign in with it.	Trägt den Schlüssel in ~/.ssh/authorized_keys auf dem Host ein, damit du dich damit anmelden kannst.
+Choose host	Host wählen
+Install	Installieren
+Update your server	Server aktualisieren
+Go to Update server	Zu „Server aktualisieren“
+Not now	Nicht jetzt
+Trust a certificate authority	Einer Zertifizierungsstelle vertrauen
+Hosts whose host key it signed (an OpenSSH host certificate) connect without asking. Others are checked by their key as usual.	Hosts, deren Host-Schlüssel sie signiert hat (ein OpenSSH-Host-Zertifikat), verbinden ohne Rückfrage. Andere werden wie gewohnt über ihren Schlüssel geprüft.
+Hosts it signs for	Hosts, für die sie signiert
+Public key of the authority	Öffentlicher Schlüssel der Stelle
+ssh-ed25519 AAAA… (the CA's .pub file)	ssh-ed25519 AAAA… (die .pub-Datei der CA)
+Trust	Vertrauen
+Host certificates for {label} are trusted now.	Host-Zertifikaten für {label} wird jetzt vertraut.
+Join a shared session	Einer geteilten Sitzung beitreten
+Someone shares their terminal (right-click in it → Share this session) and tells you the code. You see their screen and can type in it while they allow it.	Jemand teilt sein Terminal (Rechtsklick darin → Diese Sitzung teilen) und nennt dir den Code. Du siehst den Bildschirm und kannst mittippen, solange es erlaubt ist.
+Code	Code
+Server	Server
+Join	Beitreten
+Sharing stopped. The code no longer works.	Teilen beendet. Der Code gilt nicht mehr.
+Code copied. Send it to your helper.	Code kopiert. Schick ihn deinem Helfer.
+Search	Suchen
+Share this session	Diese Sitzung teilen
+Sharing goes through your own Shellport server. Set it up or sign in under Settings → Account & Sync, then share again.	Geteilt wird über deinen eigenen Shellport-Server. Richte ihn ein oder melde dich unter Einstellungen → Konto & Sync an und teile dann erneut.
+Type the address of the Shellport server the session was shared on.	Gib die Adresse des Shellport-Servers ein, über den die Sitzung geteilt wurde.
+Shared session	Geteilte Sitzung
+Sharing could not start.	Das Teilen konnte nicht starten.
+Your Shellport server is an older version that cannot pass shared sessions on yet. Shellport can update it for you on the host it runs on; your accounts, data, invite code and port stay as they are.	Dein Shellport-Server ist eine ältere Version, die geteilte Sitzungen noch nicht weitergeben kann. Shellport kann ihn auf seinem Host für dich aktualisieren; Konten, Daten, Einladungscode und Port bleiben, wie sie sind.
+Starting to share this session…	Teilen dieser Sitzung startet…
+Sharing this session	Diese Sitzung wird geteilt
+Your helper is connected.	Dein Helfer ist verbunden.
+Give your helper this code:	Gib deinem Helfer diesen Code:
+Copy the code	Code kopieren
+Copy	Kopieren
+Helper may type	Helfer darf tippen
+Off: your helper only watches	Aus: dein Helfer schaut nur zu
+Joining…	Trete bei…
+You can type in this terminal.	Du kannst in diesem Terminal tippen.
+Watching only: typing has not been allowed.	Nur Zuschauen: Tippen wurde nicht erlaubt.
+Connected.	Verbunden.
+Not connected.	Nicht verbunden.
+Stop sharing	Teilen beenden
+Leave	Verlassen
+Looks at the shared hosts	Sieht sich die freigegebenen Hosts an
+Looks at the snippets	Sieht sich die Snippets an
+Looks at the port forwarding rules	Sieht sich die Weiterleitungsregeln an
+Runs on {va}: {vb}	Führt auf {va} aus: {vb}
+Runs the snippet {va} on {vb}	Führt das Snippet {va} auf {vb} aus
+did not work	hat nicht geklappt
+Paste into terminal	Ins Terminal einfügen
+Into the open terminal, without Enter	Ins offene Terminal, ohne Enter
+Choose a provider and a model in Settings → AI first.	Wähle zuerst unter Einstellungen → KI-Assistent einen Anbieter und ein Modell.
+Open a terminal first.	Öffne zuerst ein Terminal.
+No access to your hosts (Settings → AI)	Kein Zugriff auf deine Hosts (Einstellungen → KI)
+all hosts	alle Hosts
+{va} shared host(s)	{va} freigegebene Host(s)
+, asks before each action	, fragt vor jeder Aktion
+Assistant	Assistent
+no model chosen	kein Modell gewählt
+Provider and model	Anbieter und Modell
+New conversation	Neues Gespräch
+Ask about your servers… (Enter sends)	Frag zu deinen Servern… (Enter sendet)
+Stop	Stopp
+Send	Senden
+Ask about a server, an error message or a command.	Frag zu einem Server, einer Fehlermeldung oder einem Befehl.
+Why is the disk on my web server full?	Warum ist die Platte auf meinem Webserver voll?
+Write a systemd service for a Node.js app	Schreib einen systemd-Dienst für eine Node.js-App
+Which ports are open on the NAS?	Welche Ports sind auf dem NAS offen?
+Choose where the answers come from: a local model (Ollama, LM Studio, LocalAI, llama.cpp, vLLM, Jan) or a service (OpenAI, Anthropic, OpenRouter …).	Wähle, woher die Antworten kommen: ein lokales Modell (Ollama, LM Studio, LocalAI, llama.cpp, vLLM, Jan) oder ein Dienst (OpenAI, Anthropic, OpenRouter …).
+Allow this transfer?	Diese Übertragung erlauben?
+Run this on {va}?	Das auf {va} ausführen?
+Allow	Erlauben
+Deny	Ablehnen
+Thinking…	Denkt nach…
+Stopped.	Gestoppt.
+Save all hosts, groups, keys, identities, passwords, tunnels, snippets and known hosts in one file, encrypted with a password you choose. Import it again on this or any other device.	Speichere alle Hosts, Gruppen, Schlüssel, Identitäten, Passwörter, Tunnel, Snippets und bekannten Hosts in einer Datei, verschlüsselt mit einem Passwort deiner Wahl. Importiere sie wieder auf diesem oder einem anderen Gerät.
+Export to file…	In Datei exportieren…
+Import from file…	Aus Datei importieren…
+Not available: the vault of this device could not be opened.	Nicht verfügbar: der Tresor dieses Geräts ließ sich nicht öffnen.
+Choose a Shellport export file	Shellport-Exportdatei wählen
+Shellport export	Shellport-Export
+All files	Alle Dateien
+This file is far too big for a Shellport export.	Diese Datei ist viel zu groß für einen Shellport-Export.
+Cannot read the file: {e}	Die Datei lässt sich nicht lesen: {e}
+Export to an encrypted file	In eine verschlüsselte Datei exportieren
+Export password	Export-Passwort
+at least 8 characters	mindestens 8 Zeichen
+Repeat password	Passwort wiederholen
+The passwords differ.	Die Passwörter stimmen nicht überein.
+The file holds your passwords and private keys, readable only with this password. Nobody can recover it – not even you – so keep it safe.	Die Datei enthält deine Passwörter und privaten Schlüssel, lesbar nur mit diesem Passwort. Niemand kann es wiederherstellen – auch du nicht –, bewahre es also gut auf.
+Choose file and export…	Datei wählen und exportieren…
+Encrypting…	Verschlüssele…
+Save the encrypted export	Verschlüsselten Export speichern
+Export failed: {e}	Export fehlgeschlagen: {e}
+Import from a file	Aus einer Datei importieren
+the password chosen when exporting	das beim Export gewählte Passwort
+Adds new entries and updates entries that exist in both. Nothing is deleted.	Fügt neue Einträge hinzu und aktualisiert Einträge, die es in beiden gibt. Nichts wird gelöscht.
+Replace everything	Alles ersetzen
+Afterwards this device holds exactly what is in the file; everything else is deleted.	Danach enthält dieses Gerät genau das, was in der Datei steht; alles andere wird gelöscht.
+Sync is on: deleted entries are removed from all your devices as well.	Sync ist an: gelöschte Einträge verschwinden auch von all deinen Geräten.
+I understand that entries not in the file will be deleted	Mir ist klar, dass Einträge, die nicht in der Datei sind, gelöscht werden
+Import	Importieren
+Decrypting…	Entschlüssele…
+correct horse	correct horse
+The operation stopped unexpectedly.	Der Vorgang wurde unerwartet abgebrochen.
+Search port forwarding rules...	Weiterleitungsregeln durchsuchen...
+New forwarding	Neue Weiterleitung
+Local rule (local port → host → target)	Lokale Regel (lokaler Port → Host → Ziel)
+Remote rule (host port → this device)	Remote-Regel (Host-Port → dieses Gerät)
+Dynamic rule (SOCKS proxy)	Dynamische Regel (SOCKS-Proxy)
+Set up port forwarding	Port-Weiterleitung einrichten
+Reach databases, web apps and other services behind your hosts.	Erreiche Datenbanken, Web-Apps und andere Dienste hinter deinen Hosts.
+No rule matches the search.	Keine Regel passt zur Suche.
+(no host)	(kein Host)
+{detail} · {connections} open connection(s)	{detail} · {connections} offene Verbindung(en)
+Stop tunnel	Tunnel stoppen
+Start tunnel	Tunnel starten
+Start	Starten
+Edit	Bearbeiten
+this rule	diese Regel
+Edit rule	Regel bearbeiten
+New rule	Neue Regel
+Type	Typ
+A port on this device leads, through the host, to a target the host can reach.	Ein Port auf diesem Gerät führt über den Host zu einem Ziel, das der Host erreicht.
+A port on the host leads back through this device to a target this device can reach.	Ein Port auf dem Host führt über dieses Gerät zurück zu einem Ziel, das dieses Gerät erreicht.
+A SOCKS proxy on this device; programs using it browse through the host.	Ein SOCKS-Proxy auf diesem Gerät; Programme, die ihn nutzen, gehen über den Host ins Netz.
+Label	Bezeichnung
+Database tunnel	Datenbank-Tunnel
+Host	Host
+Bind address on the host	Bind-Adresse auf dem Host
+Port on the host	Port auf dem Host
+Bind address	Bind-Adresse
+SOCKS port	SOCKS-Port
+Local port	Lokaler Port
+Destination address	Zieladresse
+Destination port	Zielport
+Binding to all addresses makes the tunnel reachable from other machines.	Die Bindung an alle Adressen macht den Tunnel von anderen Rechnern aus erreichbar.
+Start automatically	Automatisch starten
+When Shellport starts	Beim Start von Shellport
+Save	Speichern
+Save and start	Speichern und starten
+Find a host or ssh user@hostname...	Host suchen oder ssh user@hostname...
+New host	Neuer Host
+New group	Neue Gruppe
+Import from ~/.ssh/config	Aus ~/.ssh/config importieren
+Terminal	Terminal
+Serial	Seriell
+Join a shared session: see someone's terminal with the code they give you	Einer geteilten Sitzung beitreten: das Terminal von jemandem sehen, mit dem Code, den du bekommst
+Join session	Sitzung beitreten
+Show as grid	Als Raster zeigen
+Show as list	Als Liste zeigen
+Filter by tag	Nach Tag filtern
+All tags	Alle Tags
+All hosts	Alle Hosts
+Edit group	Gruppe bearbeiten
+Groups	Gruppen
+Open	Öffnen
+No hosts yet	Noch keine Hosts
+Add a host, or type user@server above and press Connect.	Leg einen Host an, oder tippe oben user@server ein und drück Verbinden.
+No hosts here.	Hier gibt es keine Hosts.
+Edit host	Host bearbeiten
+no tags	keine Tags
+Connect with Telnet	Mit Telnet verbinden
+Open in SFTP	In SFTP öffnen
+Duplicate	Duplizieren
+Copy address	Adresse kopieren
+Username	Benutzername
+Password	Passwort
+Ask when connecting	Beim Verbinden fragen
+Key	Schlüssel
+No key	Kein Schlüssel
+Identity	Identität
+No identity	Keine Identität
+Host chain (jump hosts)	Host-Kette (Jump-Hosts)
+Connect through these hosts in order before reaching this one.	Der Reihe nach über diese Hosts verbinden, bevor dieser erreicht wird.
+(deleted host)	(gelöschter Host)
+Remove	Entfernen
+Move up	Nach oben
+Add jump host…	Jump-Host hinzufügen…
+this host	dieser Host
+Proxy	Proxy
+Connect through a proxy	Über einen Proxy verbinden
+HTTP CONNECT, SOCKS5 or SOCKS4	HTTP CONNECT, SOCKS5 oder SOCKS4
+Proxy host	Proxy-Host
+Proxy port	Proxy-Port
+Proxy user	Proxy-Benutzer
+Proxy password	Proxy-Passwort
+Advanced	Erweitert
+Agent forwarding (keys from the keychain)	Agent-Weiterleitung (Schlüssel aus dem Schlüsselbund)
+Strict host key checking	Strikte Host-Schlüssel-Prüfung
+Start this host's port forwarding with its terminal	Port-Weiterleitungen dieses Hosts mit seinem Terminal starten
+Startup snippet	Start-Snippet
+None	Keins
+Terminal type	Terminaltyp
+Color scheme	Farbschema
+Backspace sends	Rücktaste sendet
+Environment variables	Umgebungsvariablen
+Add	Hinzufügen
+Host Details	Host-Details
+More	Mehr
+Enter an address first	Gib zuerst eine Adresse ein
+IP or hostname	IP oder Hostname
+General	Allgemein
+Parent group	Übergeordnete Gruppe
+No group	Keine Gruppe
+Tags	Tags
+Default	Standard
+Backspace	Rücktaste
+SSH on	SSH auf
+Credentials	Zugangsdaten
++  SSH ID, Key, Certificate	+  SSH-ID, Schlüssel, Zertifikat
+No key or identity	Kein Schlüssel und keine Identität
+Show less  ⌃	Weniger zeigen  ⌃
+Show more  ⌄	Mehr zeigen  ⌄
+From group	Von der Gruppe
+Notes	Notizen
+Telnet	Telnet
+Remove Telnet	Telnet entfernen
+Add Telnet	Telnet hinzufügen
+Name	Name
+Production	Produktion
+Hosts in this group use these settings unless they set their own.	Hosts in dieser Gruppe nutzen diese Einstellungen, außer sie legen eigene fest.
+From parent	Von der übergeordneten
+group \"{va}\" (its hosts are kept)	die Gruppe „{va}“ (ihre Hosts bleiben erhalten)
+Nothing to import	Nichts zu importieren
+{va} was not found.	{va} wurde nicht gefunden.
+Search keys and identities...	Schlüssel und Identitäten durchsuchen...
+New key	Neuer Schlüssel
+Generate key	Schlüssel erzeugen
+Import key from file…	Schlüssel aus Datei importieren…
+Paste key	Schlüssel einfügen
+Keys	Schlüssel
+No keys yet. Generate one or import an existing private key.	Noch keine Schlüssel. Erzeuge einen oder importiere einen vorhandenen privaten Schlüssel.
+Copy public key	Öffentlichen Schlüssel kopieren
+Install on a host…	Auf einem Host installieren…
+Identities	Identitäten
+Identities bundle a username with a password and/or key, reusable across hosts.	Identitäten bündeln einen Benutzernamen mit Passwort und/oder Schlüssel, für mehrere Hosts nutzbar.
+Choose a private key	Privaten Schlüssel wählen
+Edit key	Schlüssel bearbeiten
+Add key	Schlüssel hinzufügen
+My laptop key	Mein Laptop-Schlüssel
+Private key	Privater Schlüssel
+Passphrase	Passphrase
+Only if the key is encrypted	Nur wenn der Schlüssel verschlüsselt ist
+Public key	Öffentlicher Schlüssel
+ssh-ed25519-cert-v01@openssh.com AAAA...	ssh-ed25519-cert-v01@openssh.com AAAA...
+Install on host…	Auf Host installieren…
+Shellport key	Shellport-Schlüssel
+ED25519 is short, fast and supported by every current server.	ED25519 ist kurz, schnell und wird von jedem aktuellen Server unterstützt.
+Encrypts the private key	Verschlüsselt den privaten Schlüssel
+Generating…	Erzeuge…
+Generate	Erzeugen
+Key generated. Copy the public key or install it on a host.	Schlüssel erzeugt. Kopiere den öffentlichen Schlüssel oder installiere ihn auf einem Host.
+Edit identity	Identität bearbeiten
+New identity	Neue Identität
+Deploy user	Deploy-Benutzer
+Search known hosts...	Bekannte Hosts durchsuchen...
+Authority	Zertifizierungsstelle
+Trust a certificate authority for host keys	Einer Zertifizierungsstelle für Host-Schlüssel vertrauen
+No known hosts yet	Noch keine bekannten Hosts
+A server's key is saved here when you trust it on first connect.	Der Schlüssel eines Servers wird hier gespeichert, wenn du ihm beim ersten Verbinden vertraust.
+Certificate authority for {va}\nHosts whose key it signed connect without asking.\n{vb}  {vc}	Zertifizierungsstelle für {va}\nHosts, deren Schlüssel sie signiert hat, verbinden ohne Rückfrage.\n{vb}  {vc}
+the certificate authority for {va}	die Zertifizierungsstelle für {va}
+the saved key of {va}	den gespeicherten Schlüssel von {va}
+Imported {n} known host key(s).	{n} Host-Schlüssel importiert.
+Search logs...	Protokolle durchsuchen...
+Clear logs	Protokolle leeren
+Session recordings	Sitzungsmitschnitte
+Session recording is off. Turn it on in Settings → Terminal to keep a text copy of every session.	Der Sitzungsmitschnitt ist aus. Schalte ihn unter Einstellungen → Terminal ein, um von jeder Sitzung eine Textkopie zu behalten.
+AI activity ({va})	KI-Aktivität ({va})
+Agent	Agent
+No connections yet	Noch keine Verbindungen
+Every session you open is listed here.	Jede Sitzung, die du öffnest, steht hier.
+User	Benutzer
+Saved	Gespeichert
+Your server is up to date. Console sharing works now.	Dein Server ist aktuell. Konsolen-Teilen funktioniert jetzt.
+Set up the server automatically	Server automatisch einrichten
+Pick one of your hosts that has Docker (your NAS, a home server or a rented server). Shellport signs in over SSH, copies the server there, starts it with Docker Compose and fills in the address and invite code below. Then you only create your account.	Wähle einen deiner Hosts mit Docker (dein NAS, ein Heimserver oder ein gemieteter Server). Shellport meldet sich per SSH an, kopiert den Server dorthin, startet ihn mit Docker Compose und trägt Adresse und Einladungscode unten ein. Dann legst du nur noch dein Konto an.
+Set up again	Erneut einrichten
+Set up server	Server einrichten
+Done: the server at {address} runs the new version. Your accounts and data are unchanged.	Fertig: Der Server unter {address} läuft mit der neuen Version. Deine Konten und Daten sind unverändert.
+The server runs at {address}. The address and invite code are filled in below: enter your e-mail and a password and press Create account.	Der Server läuft unter {address}. Adresse und Einladungscode stehen unten: Gib deine E-Mail und ein Passwort ein und drück „Konto erstellen“.
+Your server	Dein Server
+Asking the server…	Frage den Server…
+The server does not answer right now: {e}	Der Server antwortet gerade nicht: {e}
+{va} · version {vb} · up to date, console sharing works.	{va} · Version {vb} · aktuell, Konsolen-Teilen funktioniert.
+{va} · version {vb} · an older version: update it to share consoles. Accounts, data, invite code and port stay as they are.	{va} · Version {vb} · eine ältere Version: Aktualisiere sie, um Konsolen zu teilen. Konten, Daten, Einladungscode und Port bleiben, wie sie sind.
+Update server signs in to the host the server runs on, copies the newest server version there and rebuilds it with Docker Compose.	„Server aktualisieren“ meldet sich am Host des Servers an, kopiert die neueste Serverversion dorthin und baut sie mit Docker Compose neu.
+Runs on	Läuft auf
+Update server	Server aktualisieren
+Server for updates	Server für Updates
+About	Über
+Data folder: {va}	Datenordner: {va}
+SSH, SFTP, tunnels, jump hosts and end-to-end encrypted sync with your own server. No subscriptions, no limits.	SSH, SFTP, Tunnel, Jump-Hosts und Ende-zu-Ende-verschlüsselter Sync mit deinem eigenen Server. Kein Abo, keine Grenzen.
+Signed in as {va}	Angemeldet als {va}
+Syncing…	Synchronisiere…
+Last sync failed: {e}	Letzter Sync fehlgeschlagen: {e}
+Last sync: {va}	Letzter Sync: {va}
+{va} local change(s) waiting	{va} lokale Änderung(en) warten
+Sync now	Jetzt synchronisieren
+Refresh devices	Geräte aktualisieren
+Sign out	Abmelden
+Sync automatically	Automatisch synchronisieren
+Push changes right away and receive other devices' changes live	Änderungen sofort hochladen und die anderer Geräte live empfangen
+Sync keys, identities and passwords	Schlüssel, Identitäten und Passwörter synchronisieren
+Everything is encrypted on this device before upload; the server never sees it.	Alles wird auf diesem Gerät vor dem Hochladen verschlüsselt; der Server sieht es nie.
+Devices ({va} items stored on the server)	Geräte ({va} Einträge auf dem Server)
+{va}  (this device)	{va}  (dieses Gerät)
+last seen {va}	zuletzt gesehen {va}
+Sign out device	Gerät abmelden
+Change password	Passwort ändern
+Current password	Aktuelles Passwort
+New password	Neues Passwort
+at least 10 characters	mindestens 10 Zeichen
+Repeat new password	Neues Passwort wiederholen
+Sign out all other devices	Alle anderen Geräte abmelden
+Your vault key stays the same; only its wrapping changes. There is no recovery without the password.	Dein Tresor-Schlüssel bleibt gleich; nur seine Verpackung ändert sich. Ohne das Passwort gibt es keine Wiederherstellung.
+Delete account	Konto löschen
+Deletes all synced data on the server. Data on this device stays.	Löscht alle synchronisierten Daten auf dem Server. Die Daten auf diesem Gerät bleiben.
+Delete my account	Mein Konto löschen
+Sync hosts, groups, keys, tunnels, jump-host chains, snippets and known hosts between your devices through your own Shellport server (see the server folder: docker compose up -d). Everything is encrypted on your device first.	Synchronisiere Hosts, Gruppen, Schlüssel, Tunnel, Jump-Host-Ketten, Snippets und bekannte Hosts zwischen deinen Geräten über deinen eigenen Shellport-Server (siehe Ordner server: docker compose up -d). Alles wird zuerst auf deinem Gerät verschlüsselt.
+Server address	Serveradresse
+Test connection	Verbindung testen
+Sign in	Anmelden
+Create account	Konto erstellen
+Email	E-Mail
+Invite code (if the server asks for one)	Einladungscode (falls der Server einen verlangt)
+The password encrypts your vault. The server cannot reset it: keep it safe.	Das Passwort verschlüsselt deinen Tresor. Der Server kann es nicht zurücksetzen: Bewahre es gut auf.
+Allow self-signed certificates	Selbstsignierte Zertifikate erlauben
+Only for your own server without a public certificate (e.g. inside your LAN).	Nur für deinen eigenen Server ohne öffentliches Zertifikat (z. B. in deinem LAN).
+Device name	Gerätename
+Shellport on my PC	Shellport auf meinem PC
+Interface	Oberfläche
+Language	Sprache
+System ({system})	System ({system})
+Animations	Animationen
+Short transitions for pages, panels, dialogs and hover colours. Off: everything switches instantly.	Kurze Übergänge für Seiten, Leisten, Dialoge und Hover-Farben. Aus: Alles wechselt sofort.
+Font	Schrift
+Font size	Schriftgröße
+Cursor	Cursor
+Block	Block
+Underline	Unterstrich
+Bar	Balken
+Scrollback lines	Verlaufszeilen
+Blinking cursor	Blinkender Cursor
+Copy on select	Beim Markieren kopieren
+Selected text goes to the clipboard right away	Markierter Text kommt sofort in die Zwischenablage
+Right click pastes	Rechtsklick fügt ein
+Ctrl+A selects all	Strg+A markiert alles
+Off: Ctrl+A goes to the shell (line start, tmux prefix); Ctrl+Shift+A still selects all	Aus: Strg+A geht an die Shell (Zeilenanfang, tmux-Präfix); Strg+Umschalt+A markiert weiterhin alles
+Ask before pasting several lines	Vor dem Einfügen mehrerer Zeilen fragen
+Only when the shell would run each line at once (programs with bracketed paste wait for Enter anyway)	Nur wenn die Shell jede Zeile sofort ausführen würde (Programme mit Bracketed Paste warten ohnehin auf Enter)
+Flash on bell	Bei Glocke aufblitzen
+Reconnect by itself	Selbst neu verbinden
+When the connection to a host breaks (not when the shell exits): after 2 s, then longer pauses	Wenn die Verbindung zu einem Host abreißt (nicht, wenn die Shell endet): nach 2 s, dann mit längeren Pausen
+Detect the host's operating system	Betriebssystem des Hosts erkennen
+Shows its colour on the host card	Zeigt seine Farbe auf der Host-Karte
+Record sessions	Sitzungen mitschneiden
+Keep a text copy of every session in the logs folder	Von jeder Sitzung eine Textkopie im Protokollordner behalten
+Local shell	Lokale Shell
+Shortcuts in a terminal: Ctrl+A or Ctrl+Shift+A selects all (scrollback included), Ctrl+C copies when text is selected, Ctrl+V pastes, Shift+click extends a selection, Ctrl+Shift+F finds, Ctrl+click opens a link, Ctrl+Plus/Minus/0 zoom, Shift+PageUp/PageDown scroll. Tabs: Ctrl+Tab / Ctrl+Shift+Tab next / previous, Ctrl+Shift+T new connection, Ctrl+Shift+W close, Ctrl+Shift+D split, Ctrl+Shift+1…9 go to a tab.	Tastenkürzel im Terminal: Strg+A oder Strg+Umschalt+A markiert alles (samt Verlauf), Strg+C kopiert markierten Text, Strg+V fügt ein, Umschalt+Klick erweitert eine Markierung, Strg+Umschalt+F sucht, Strg+Klick öffnet einen Link, Strg+Plus/Minus/0 zoomt, Umschalt+Bild↑/Bild↓ scrollt. Tabs: Strg+Tab / Strg+Umschalt+Tab nächster / vorheriger, Strg+Umschalt+T neue Verbindung, Strg+Umschalt+W schließen, Strg+Umschalt+D nebeneinander, Strg+Umschalt+1…9 zu einem Tab.
+The server offers no models yet.	Der Server bietet noch keine Modelle an.
+{va} model(s) found: pick one below.	{va} Modell(e) gefunden: Wähle unten eines.
+AI assistant	KI-Assistent
+Ask about servers, error messages and commands in the assistant's panel (Ctrl+Shift+I, or the star in the window bar). The answers come from the model you choose here: one on your computer or network, or an online service.	Frag den Assistenten zu Servern, Fehlermeldungen und Befehlen (Strg+Umschalt+I oder der Stern in der Fensterleiste). Die Antworten kommen von dem Modell, das du hier wählst: eines auf deinem Rechner oder im Netzwerk, oder ein Online-Dienst.
+Provider	Anbieter
+API key	API-Schlüssel
+API key (if the server wants one)	API-Schlüssel (falls der Server einen will)
+kept on this computer only, protected by Windows	bleibt nur auf diesem Computer, von Windows geschützt
+Model	Modell
+Load models	Modelle laden
+Asks the server which models it has (this also checks the address and the key)	Fragt den Server, welche Modelle er hat (das prüft auch Adresse und Schlüssel)
+Local models need no key. To let the assistant work on your hosts, pick one that can use tools (Qwen 2.5 or 3, Llama 3.1 or newer, Mistral Nemo …); others can only answer.	Lokale Modelle brauchen keinen Schlüssel. Damit der Assistent auf deinen Hosts arbeiten kann, wähle eines mit Werkzeug-Unterstützung (Qwen 2.5 oder 3, Llama 3.1 oder neuer, Mistral Nemo …); andere können nur antworten.
+AI access to your hosts	KI-Zugriff auf deine Hosts
+Let the assistant, and AI agents such as Claude Code, Codex or Cursor (any MCP client), use your saved hosts: list them, run commands and copy files. Passwords and keys stay inside Shellport; the AI only sees names, addresses and output.	Lass den Assistenten und KI-Agenten wie Claude Code, Codex oder Cursor (jeden MCP-Client) deine gespeicherten Hosts nutzen: sie auflisten, Befehle ausführen und Dateien kopieren. Passwörter und Schlüssel bleiben in Shellport; die KI sieht nur Namen, Adressen und Ausgaben.
+Allow AI to use your hosts	KI darf deine Hosts nutzen
+Off by default	Standardmäßig aus
+Ask me before every command	Vor jedem Befehl fragen
+Shows a confirmation window with the host and command	Zeigt eine Rückfrage mit Host und Befehl
+Otherwise only the hosts ticked below	Sonst nur die unten angehakten Hosts
+Allow file transfers	Dateiübertragungen erlauben
+Upload and download through SFTP	Hoch- und Herunterladen über SFTP
+Connect an MCP agent	Einen MCP-Agenten verbinden
+Claude Desktop and other MCP clients (JSON config)	Claude Desktop und andere MCP-Clients (JSON-Konfiguration)
+The Claude Desktop app does not see what Claude Code has added. Quit it completely, add this to {va} (keep what is already there), then start it again.	Die Claude-Desktop-App sieht nicht, was in Claude Code eingetragen ist. Beende sie vollständig, füge das in {va} ein (Vorhandenes behalten) und starte sie neu.
+What the assistant and agents did is listed under Logs. Hosts need a saved host key: connect once yourself first.	Was Assistent und Agenten getan haben, steht unter Protokolle. Hosts brauchen einen gespeicherten Host-Schlüssel: Verbinde dich zuerst einmal selbst.
+Updates	Updates
+Installed version: {va}	Installierte Version: {va}
+Check for updates automatically	Automatisch nach Updates suchen
+Every few hours, from your update server	Alle paar Stunden, von deinem Update-Server
+empty = your sync server	leer = dein Sync-Server
+Channel	Kanal
+Stable	Stabil
+Beta	Beta
+Release signing key (optional)	Signaturschlüssel für Releases (optional)
+base64 public key; when set, only signed updates install	öffentlicher Base64-Schlüssel; wenn gesetzt, werden nur signierte Updates installiert
+Check now	Jetzt prüfen
+Installation	Installation
+Running from {va}	Läuft aus {va}
+On Linux, Shellport comes as a .rpm package (Fedora, openSUSE), a .deb package (Debian, Ubuntu, Mint) or a folder with install.sh. Updates install themselves: the package versions ask for your password in the system dialog. Remove it with your package manager or uninstall.sh.	Unter Linux gibt es Shellport als .rpm-Paket (Fedora, openSUSE), als .deb-Paket (Debian, Ubuntu, Mint) oder als Ordner mit install.sh. Updates installieren sich selbst: Die Paketversionen fragen im Systemdialog nach deinem Passwort. Entfernen mit deinem Paketmanager oder uninstall.sh.
+Installed in {va}	Installiert in {va}
+Remove Shellport from Windows Settings → Apps, or here.	Entferne Shellport unter Windows-Einstellungen → Apps oder hier.
+Uninstall Shellport…	Shellport deinstallieren…
+Shellport runs without installation from this folder.	Shellport läuft ohne Installation aus diesem Ordner.
+Installing adds it to the Start menu, keeps it up to date and lists it under Apps (no administrator rights needed).	Die Installation trägt es ins Startmenü ein, hält es aktuell und listet es unter Apps (ohne Administratorrechte).
+Install on this computer	Auf diesem Computer installieren
+Installed to {va}	Installiert nach {va}
+Installation failed: {e}	Installation fehlgeschlagen: {e}
+Search snippets...	Snippets durchsuchen...
+New snippet	Neues Snippet
+New package	Neues Paket
+Packages	Pakete
+All	Alle
+Rename	Umbenennen
+No snippets yet	Noch keine Snippets
+Save commands you use often and run them on one or many hosts.	Speichere oft genutzte Befehle und führe sie auf einem oder vielen Hosts aus.
+Edit snippet	Snippet bearbeiten
+Update packages	Pakete aktualisieren
+Package	Paket
+No package	Kein Paket
+Script	Skript
+sudo apt update && sudo apt upgrade -y	sudo apt update && sudo apt upgrade -y
+Runs line by line in the remote shell, as if typed.	Läuft Zeile für Zeile in der entfernten Shell, als wäre es getippt.
+Save and run on…	Speichern und ausführen auf…
+this snippet	dieses Snippet
+Rename package	Paket umbenennen
+Maintenance	Wartung
+Install Shellport	Shellport installieren
+Uninstall Shellport	Shellport deinstallieren
+SSH client with tabs, SFTP, tunnels, jump hosts and end-to-end encrypted sync with your own server.	SSH-Client mit Tabs, SFTP, Tunneln, Jump-Hosts und Ende-zu-Ende-verschlüsseltem Sync mit deinem eigenen Server.
+Installs for your user into {va}	Installiert für deinen Benutzer nach {va}
+Start menu entry	Eintrag im Startmenü
+Desktop shortcut	Verknüpfung auf dem Desktop
+Start Shellport when done	Shellport danach starten
+Shellport is installed in {va}.	Shellport ist in {va} installiert.
+Removes Shellport, its shortcuts and its entry in Installed apps.	Entfernt Shellport, seine Verknüpfungen und seinen Eintrag unter „Installierte Apps“.
+Also delete my vault, settings and logs on this computer	Auch meinen Tresor, die Einstellungen und Protokolle auf diesem Computer löschen
+Data synced to your server stays there.	Auf deinen Server synchronisierte Daten bleiben dort.
+Uninstall	Deinstallieren
+Shellport was removed.	Shellport wurde entfernt.
+Connecting…	Verbinde…
+Connected	Verbunden
+Transfer failed: {e}	Übertragung fehlgeschlagen: {e}
+Local	Lokal
+Refresh	Aktualisieren
+New folder	Neuer Ordner
+Up	Nach oben
+Drives	Laufwerke
+Connect to one of your saved hosts to work with its files.	Verbinde dich mit einem deiner gespeicherten Hosts, um mit seinen Dateien zu arbeiten.
+Connect to host	Mit Host verbinden
+Select host	Host wählen
+Add a host first.	Leg zuerst einen Host an.
+Disconnect	Trennen
+Try again	Erneut versuchen
+Loading…	Lädt…
+Cannot delete {va}: {e}	{va} lässt sich nicht löschen: {e}
+Cannot open {va}: {e}	{va} lässt sich nicht öffnen: {e}
+{va} is a program: its folder opens instead	{va} ist ein Programm: Stattdessen öffnet sich sein Ordner
+Transfers	Übertragungen
+Clear finished	Fertige entfernen
+Create	Erstellen
+Date Modified	Geändert
+Size	Größe
+Kind	Art
+History	Verlauf
+Themes	Farbschemata
+Light	Hell
+Dark	Dunkel
+in use	aktiv
+Copy text when selected	Text beim Markieren kopieren
+Get help	Hilfe holen
+A helper enters a code and sees this terminal live, and can type in it while you allow it.	Ein Helfer gibt einen Code ein, sieht dieses Terminal live und kann mittippen, solange du es erlaubst.
+This session is shared	Diese Sitzung wird geteilt
+No snippets yet. Add them under Snippets in the vault.	Noch keine Snippets. Leg sie im Tresor unter Snippets an.
+No sessions yet.	Noch keine Sitzungen.
+Reconnecting now…	Verbinde jetzt neu…
+Reconnecting in 1 second…	Neue Verbindung in 1 Sekunde…
+Reconnecting in {n} seconds…	Neue Verbindung in {n} Sekunden…
+{url}\n(only web addresses open from the terminal)	{url}\n(aus dem Terminal öffnen sich nur Webadressen)
+{va} lines up — scroll down or press a key	{va} Zeilen weiter oben – nach unten scrollen oder eine Taste drücken
+Connection lost	Verbindung verloren
+Connection failed	Verbindung fehlgeschlagen
+Session ended	Sitzung beendet
+Could not join	Beitreten fehlgeschlagen
+Sharing ended	Teilen beendet
+Reconnect now	Jetzt neu verbinden
+Join again	Erneut beitreten
+Reconnect	Neu verbinden
+Close tab	Tab schließen
+Find (regular expression)	Suchen (regulärer Ausdruck)
+Find in history	Im Verlauf suchen
+Aa	Aa
+Match case (Alt+C)	Groß-/Kleinschreibung beachten (Alt+C)
+Regular expression (Alt+R)	Regulärer Ausdruck (Alt+R)
+No matches	Keine Treffer
+Older match (Enter)	Älterer Treffer (Enter)
+Newer match (Shift+Enter)	Neuerer Treffer (Umschalt+Enter)
+The shell runs each line as a command as soon as it arrives.	Die Shell führt jede Zeile als Befehl aus, sobald sie ankommt.
+Find…	Suchen…
+Select all	Alles markieren
+Snippets…	Snippets…
+Clear scrollback	Verlauf leeren
+Reset terminal	Terminal zurücksetzen
+Leaves what a full-screen program left switched on (its own screen, mouse mode), so the history scrolls again	Schaltet ab, was ein Vollbildprogramm angelassen hat (eigener Bildschirm, Mausmodus), damit der Verlauf wieder scrollt
+Share this session…	Diese Sitzung teilen…
+Split: the same again beside it	Nebeneinander: dieselbe Sitzung noch einmal
+Split: another host or tab beside it…	Nebeneinander: anderer Host oder Tab…
+Take out of the split view	Aus dem Nebeneinander nehmen
+Release to take it out of the split view	Loslassen, um ihn aus dem Nebeneinander zu nehmen
+Release to show it here	Loslassen, um ihn hier anzuzeigen
+Show a tab beside the others, or take it out again	Tab daneben anzeigen oder wieder herausnehmen
+Drag the tab	Tab ziehen
+At most six sessions fit side by side.	Höchstens sechs Sitzungen passen nebeneinander.
+Show beside it	Daneben anzeigen
+{va} of {vb} places taken	{va} von {vb} Plätzen belegt
+Open tabs	Offene Tabs
+Search hosts	Hosts durchsuchen
+Hide	Verbergen
+Show	Zeigen
+The server does not allow this forwarding: TCP forwarding is switched off there (AllowTcpForwarding in its SSH settings).	Der Server erlaubt diese Weiterleitung nicht: TCP-Weiterleitung ist dort ausgeschaltet (AllowTcpForwarding in seinen SSH-Einstellungen).
+The connection was refused: nothing listens on that port. Is SSH running there, and is the port right?	Die Verbindung wurde abgelehnt: Auf dem Port lauscht nichts. Läuft dort SSH, und stimmt der Port?
+No answer in time: the machine is offline, or a firewall blocks the port.	Keine Antwort in der Zeit: Der Rechner ist offline, oder eine Firewall sperrt den Port.
+This name could not be found. Check the spelling, or use the IP address.	Dieser Name wurde nicht gefunden. Prüfe die Schreibweise oder nimm die IP-Adresse.
+Connecting was cancelled.	Das Verbinden wurde abgebrochen.
+The connection to the host broke: the network dropped, the computer slept, or the server restarted.	Die Verbindung zum Host ist abgerissen: Das Netz war weg, der Computer hat geschlafen, oder der Server wurde neu gestartet.
+The remote shell has ended. Reconnect to open a new one.	Die entfernte Shell wurde beendet. Verbinde neu, um eine neue zu öffnen.
+On	An
+Off	Aus
+just now	gerade eben
+{va} min ago	vor {va} Min.
+{va} days ago	vor {va} Tagen
+Reached \"{va}\" (server {vb}, sign-ups {vc}).	„{va}“ erreicht (Server {vb}, Registrierung {vc}).
+SSH  {va}	SSH  {va}
+Update {va}%	Update {va} %
+synced {va}	synchronisiert {va}
+{running} tunnel(s) active	{running} Tunnel aktiv
+Assistant (Ctrl+Shift+I)	Assistent (Strg+Umschalt+I)
+{label} (telnet)	{label} (Telnet)
+Reconnecting (attempt {va})…	Verbinde neu (Versuch {va})…
+{key_type}  {fingerprint}	{key_type}  {fingerprint}
+Delete {what}?	{what} löschen?
+{va}  ({vb})	{va}  ({vb})
+Uploads {va} to {vb}:{vc}	Lädt {va} nach {vb}:{vc} hoch
+Downloads {va}:{vb} to {vc}	Lädt {va}:{vb} nach {vc} herunter
+Uses {other}	Nutzt {other}
+{va} ({vb})	{va} ({vb})
+Uses {hosts}{va}	Nutzt {hosts}{va}
+Close (Ctrl+Shift+I)	Schließen (Strg+Umschalt+I)
+Contains {summary}.	Enthält {summary}.
+Merge (recommended)	Zusammenführen (empfohlen)
+Exported {summary} to {va}	{summary} nach {va} exportiert
+Imported {summary} ({va})	{summary} importiert ({va})
+via {va} hop(s)	über {va} Zwischenstation(en)
+{n} Hosts	{n} Hosts
++{n} more	+{n} weitere
+Recently connected	Zuletzt verbunden
+SSH to a saved host	SSH zu einem gespeicherten Host
+A server for SSH or Telnet	Ein Server für SSH oder Telnet
+Every Host entry of your SSH config	Alle Host-Einträge deiner SSH-Konfiguration
+Cancel all	Alle abbrechen
+Cancelled	Abgebrochen
+Stopping…	Wird abgebrochen…
+A folder cannot be put into itself.	Ein Ordner lässt sich nicht in sich selbst einfügen.
+Cannot paste {va}: {e}	{va} lässt sich nicht einfügen: {e}
+Choose…	Auswählen…
+Copied: {va}. Paste it with Ctrl+V or a right-click.	Kopiert: {va}. Mit Strg+V oder Rechtsklick einfügen.
+copy	Kopie
+Cut	Ausschneiden
+Cut: {va}. Paste it with Ctrl+V or a right-click.	Ausgeschnitten: {va}. Mit Strg+V oder Rechtsklick einfügen.
+Download folder	Download-Ordner
+Downloads in SFTP go here. Empty: the system's Downloads folder. Pasting on the left side (Ctrl+V) puts files into the folder open there.	Downloads in SFTP landen hier. Leer: der Downloads-Ordner des Systems. Mit Einfügen auf der linken Seite (Strg+V) landen Dateien im dort geöffneten Ordner.
+File transfers	Dateiübertragung
+Paste {va}	{va} einfügen
+Paste {va} into it	{va} hier hinein einfügen
+something with that name is there already	dort gibt es schon etwas mit diesem Namen
+That was cut or copied on another host. Connect to it again to paste it.	Das wurde auf einem anderen Host ausgeschnitten oder kopiert. Verbinde dich wieder mit ihm, um es einzufügen.
+Cannot create {va}: {e}	{va} lässt sich nicht anlegen: {e}
+Cannot rename {va}: {e}	{va} lässt sich nicht umbenennen: {e}
+Copy path	Pfad kopieren
+Delete…	Löschen…
+Delete {va}?	{va} löschen?
+Done · {va} → {vb}	Fertig · {va} → {vb}
+Double-click	Doppelklick
+Download	Herunterladen
+Failed: {e}	Fehlgeschlagen: {e}
+opens when it is here	öffnet sich, sobald sie da ist
+Show in the file manager	Im Dateimanager zeigen
+Starting… → {va}	Startet… → {va}
+The file is deleted on the host. This cannot be undone.	Die Datei wird auf dem Host gelöscht. Das lässt sich nicht rückgängig machen.
+The file is deleted on this computer, not moved to the trash.	Die Datei wird auf diesem Rechner gelöscht, nicht in den Papierkorb verschoben.
+The folder and everything in it are deleted on the host. This cannot be undone.	Der Ordner wird samt Inhalt auf dem Host gelöscht. Das lässt sich nicht rückgängig machen.
+The folder and everything in it are deleted on this computer, not moved to the trash.	Der Ordner wird samt Inhalt auf diesem Rechner gelöscht, nicht in den Papierkorb verschoben.
+{va} downloaded to {vb}	{va} nach {vb} heruntergeladen
+{va} of {vb} → {vc}	{va} von {vb} → {vc}
+{va} running	{va} aktiv
+{va} uploaded to {vb}	{va} nach {vb} hochgeladen
+{va} – click to connect	{va} – Klick verbindet
+group \"{va}\"	die Gruppe „{va}“
+host \"{va}\"	den Host „{va}“
+{va} (copy)	{va} (Kopie)
+Key  {va}  ({vb})	Schlüssel  {va}  ({vb})
+Identity  {va}  ({vb})	Identität  {va}  ({vb})
+Username (optional)	Benutzername (optional)
+{va} key	Schlüssel {va}
+Imported {added} host(s) from {va}.	{added} Host(s) aus {va} importiert.
+key \"{va}\"	den Schlüssel „{va}“
+Auth {va}	Anmeldung: {va}
+{va}  {vb}	{va}  {vb}
+Certificate (optional)	Zertifikat (optional)
+Passphrase (optional)	Passphrase (optional)
+identity \"{va}\"	die Identität „{va}“
+{va}\n{vb}  {vc}	{va}\n{vb}  {vc}
+{va}, {vb}	{va}, {vb}
+Deutsch	Deutsch
+English	English
+Keepalive (seconds, 0 = off)	Keepalive (Sekunden, 0 = aus)
+PowerShell (default), cmd.exe, pwsh.exe, wsl.exe…	PowerShell (Standard), cmd.exe, pwsh.exe, wsl.exe…
+Install {va}	{va} installieren
+package \"{va}\"	das Paket „{va}“
+{va} file	{va}-Datei
+{reason}\n{when} (attempt {attempt})	{reason}\n{when} (Versuch {attempt})
+{reason}\n{when}	{reason}\n{when}
+{va} of {vb}{more}	{va} von {vb}{more}
+Close (Esc)	Schließen (Esc)
+Paste {va} lines?	{va} Zeilen einfügen?
+… and {va} more	… und {va} weitere
+Paste (Enter)	Einfügen (Enter)
+Cancel (Esc)	Abbrechen (Esc)
+port	Port
+value	Wert
+Account & sync	Konto & Sync
+Clear terminal	Terminal leeren
+Shortcuts	Tastenkürzel
+AI	KI
+Backup	Backup
+Updates & installation	Updates & Installation
+Search settings	Einstellungen durchsuchen
+Nothing found.	Nichts gefunden.
+In the terminal	Im Terminal
+Copy the selected text	Markierten Text kopieren
+A word back or forward in the command	Ein Wort zurück oder vor im Befehl
+Delete the word before or after the cursor	Wort vor oder nach dem Cursor löschen
+Pick a snippet	Snippet auswählen
+Broadcast typing to other tabs, or stop	Eingaben an andere Tabs senden oder aufhören
+Upload files to the host (SSH)	Dateien auf den Host hochladen (SSH)
+Del	Entf
+Drop files	Dateien hineinziehen
+Upload files…	Dateien hochladen…
+Or drop files onto the terminal	Oder Dateien ins Terminal ziehen
+Broadcast input from this tab	Eingaben dieses Tabs an andere senden
+Stop broadcasting in this tab	Eingaben dieses Tabs nicht mehr senden
+Broadcast input in all tabs	Eingaben aller Tabs an alle senden
+Stop broadcasting everywhere	Senden an andere Tabs überall beenden
+Broadcast: typing goes to {va} tabs	Broadcast: Eingaben gehen an {va} Tabs
+Broadcast: switch it on in another tab too (Ctrl+Shift+B)	Broadcast: in einem weiteren Tab auch einschalten (Strg+Umschalt+B)
+Drop to upload to the host	Loslassen, um auf den Host hochzuladen
+Drop to insert the paths	Loslassen, um die Pfade einzufügen
+Files to upload	Dateien zum Hochladen
+Upload to {host}	Hochladen auf {host}
+Folder on the host	Ordner auf dem Host
+~ is your home folder. Files with the same name there are replaced.	~ ist dein Home-Ordner. Gleichnamige Dateien dort werden ersetzt.
+Upload	Hochladen
+Files can only be uploaded to an SSH host.	Dateien lassen sich nur auf einen SSH-Host hochladen.
+Upload: connecting…	Upload: verbinde…
+Upload: {va}	Upload: {va}
+Upload: starting…	Upload: startet…
+Uploading {name} · {pct}% ({va} of {vb})	Lade {name} hoch · {pct}% ({va} von {vb})
+Uploading {name} · {pct}%	Lade {name} hoch · {pct}%
+Upload failed: {e}	Hochladen fehlgeschlagen: {e}
+{name} uploaded to {dir}	{name} nach {dir} hochgeladen
+{va} files uploaded to {dir}	{va} Dateien nach {dir} hochgeladen
+Select everything (with the history)	Alles markieren (samt Verlauf)
+Find in the history	Im Verlauf suchen
+Clear the screen and the history	Bildschirm und Verlauf leeren
+Open a link	Link öffnen
+Extend the selection	Markierung erweitern
+Select while a program uses the mouse	Markieren, während ein Programm die Maus nutzt
+Bigger, smaller, normal text	Schrift größer, kleiner, normal
+Scroll a page	Eine Seite scrollen
+Tabs and window	Tabs und Fenster
+Next or previous tab	Nächster oder vorheriger Tab
+New connection	Neue Verbindung
+Close the tab	Tab schließen
+New session beside it (up to 6 side by side)	Neue Sitzung daneben (bis zu 6 nebeneinander)
+Go to tab 1 to 9	Zu Tab 1 bis 9
+Open or close the assistant	Assistent öffnen oder schließen
+In the find bar	In der Suchleiste
+Older or newer match	Älterer oder neuerer Treffer
+Match case, regular expression	Groß-/Kleinschreibung, regulärer Ausdruck
+Close the find bar	Suchleiste schließen
+or	oder
+Ctrl+A goes to the shell when that is switched off under Keyboard.	Strg+A geht an die Shell, wenn das unter Tastatur ausgeschaltet ist.
+All keyboard shortcuts are under Settings > Shortcuts.	Alle Tastenkürzel stehen unter Einstellungen > Tastenkürzel.
+Ctrl	Strg
+Shift	Umschalt
+Click	Klick
+Drag	Ziehen
+Page Up	Bild↑
+Page Down	Bild↓
+# from the earlier lang table (merged)
+SFTP	SFTP
+OK	OK
+Keyboard	Tastatur
+Security	Sicherheit
+AI agents	KI-Agenten
+Device name, hosts view, connection behaviour	Gerätename, Hosts-Ansicht, Verbindungsverhalten
+Font, colours, cursor, scrollback	Schrift, Farben, Cursor, Verlauf
+Shortcuts and mouse	Tastenkürzel und Maus
+Your server, your account, updating the server	Dein Server, dein Konto, Server aktualisieren
+App password, lock, certificates	App-Passwort, Sperre, Zertifikate
+Let an AI agent use your hosts	Einen KI-Agenten deine Hosts nutzen lassen
+Updates of Shellport and publishing a version	Updates von Shellport und Version veröffentlichen
+Version and folders	Version und Ordner
+The language of menus and messages. Texts without a translation stay English.	Sprache der Menüs und Meldungen. Texte ohne Übersetzung bleiben englisch.
+Shown in your server's device list, so you can tell your computers apart.	Wird in der Geräteliste deines Servers angezeigt, damit du deine Computer unterscheiden kannst.
+Show hosts as a list	Hosts als Liste zeigen
+Instead of cards	Statt als Karten
+Shows its logo on the host card (Debian, Ubuntu, Fedora…)	Zeigt sein Logo auf der Host-Karte (Debian, Ubuntu, Fedora…)
+Ask before closing a running session	Vor dem Schließen einer laufenden Sitzung fragen
+A tab with a live connection asks first	Ein Tab mit aktiver Verbindung fragt vorher nach
+Reconnect automatically	Automatisch neu verbinden
+When the line to a host breaks, Shellport connects again by itself (up to 5 tries). A session you ended with exit stays ended.	Bricht die Leitung zu einem Host ab, verbindet Shellport selbst neu (bis zu 5 Versuche). Eine mit exit beendete Sitzung bleibt beendet.
+Keeps idle connections from being dropped by routers and firewalls.	Verhindert, dass Router und Firewalls ruhende Verbindungen trennen.
+Shortcuts and mouse options are under Keyboard.	Tastenkürzel und Maus-Optionen findest du unter Tastatur.
+Keyboard and mouse	Tastatur und Maus
+Ctrl+A selects all text	Strg+A wählt den ganzen Text aus
+Tab and search shortcuts	Tab- und Such-Kürzel
+Selection ends after copying	Markierung endet nach dem Kopieren
+Middle click pastes	Mittelklick fügt ein
+Scroll speed	Scroll-Geschwindigkeit
+All shortcuts in a terminal	Alle Kürzel im Terminal
+App password	App-Passwort
+New app password	Neues App-Passwort
+Repeat	Wiederholen
+Turn on app password	App-Passwort einschalten
+Turn off	Ausschalten
+Lock now	Jetzt sperren
+Current app password	Aktuelles App-Passwort
+Connections and secrets	Verbindungen und Geheimnisse
+Shellport is locked	Shellport ist gesperrt
+Enter your app password to continue.	Gib dein App-Passwort ein, um fortzufahren.
+Unlock	Entsperren
+That is not the app password.	Das ist nicht das App-Passwort.
+Public address with HTTPS	Öffentliche Adresse mit HTTPS
+Switch to HTTPS	Auf HTTPS umstellen
+Installed version	Installierte Version
+Publish this version	Diese Version veröffentlichen
+Install updates by itself	Updates selbst installieren
+Reaching the host	Host erreichen
+Secure connection	Sichere Verbindung
+Opening the shell	Shell öffnen
+Connecting	Verbinden
+Copy link	Link kopieren
+A link with the code and the server address. It opens in any browser (no Shellport needed), or your helper pastes it into Shellport. No account on your server is needed	Ein Link mit Code und Serveradresse. Er öffnet sich in jedem Browser (Shellport ist nicht nötig), oder dein Helfer fügt ihn in Shellport ein. Ein Konto auf deinem Server braucht er nicht
+Link copied. It opens in any browser, or your helper pastes it into Shellport. They must be able to reach the address in it (same network or VPN).	Link kopiert. Er öffnet sich in jedem Browser, oder dein Helfer fügt ihn in Shellport ein. Er muss die Adresse darin erreichen können (gleiches Netz oder VPN).
+Give your helper this code, or a link that opens in any browser:	Gib deinem Helfer diesen Code oder einen Link, der in jedem Browser aufgeht:
+Give your helper this link (this PC passes the session on):	Gib deinem Helfer diesen Link (dieser PC reicht die Sitzung weiter):
+Close this session?	Diese Sitzung schließen?
+Close session	Sitzung schließen
+Keep it	Behalten
+Search the terminal	Im Terminal suchen
+App	App
+Sync & security	Sync & Sicherheit
+Artificial intelligence	Künstliche Intelligenz
+Claude in the side panel of a terminal	Claude im Seitenpanel eines Terminals
+Claude in your terminal	Claude in deinem Terminal
+Let agents use your hosts	Agenten deine Hosts nutzen lassen
+Connection	Verbindung
+Sign in with your Claude account, or use an Anthropic API key.	Melde dich mit deinem Claude-Konto an oder nutze einen Anthropic-API-Schlüssel.
+Claude account	Claude-Konto
+Connected: Claude account	Verbunden: Claude-Konto
+Claude Code not found	Claude Code nicht gefunden
+Ready: API key saved	Bereit: API-Schlüssel gespeichert
+No key saved yet	Noch kein Schlüssel gespeichert
+Behaviour	Verhalten
+Which model answers, what it sees and whether it may act.	Welches Modell antwortet, was es sieht und ob es handeln darf.
+The Claude model that answers your questions.	Das Claude-Modell, das deine Fragen beantwortet.
+Access	Zugriff
+Who may do what, and with which hosts.	Wer was darf und mit welchen Hosts.
+Connect your agent	Agent verbinden
+Copy the line for your agent, or the JSON for other MCP clients.	Kopiere die Zeile für deinen Agenten oder das JSON für andere MCP-Clients.
+Allow AI agents	KI-Agenten erlauben
+Ask about what you see	Frag zu dem, was du siehst
+Why is the disk full?	Warum ist die Platte voll?
+What is using the CPU?	Was belastet die CPU?
+Explain the last error	Erkläre den letzten Fehler
+Enter sends	Enter sendet
+You	Du
+AI settings	KI-Einstellungen
+Clear the conversation	Unterhaltung löschen
+Connect Claude	Claude verbinden
+Shelly, the little octopus	Shelly, der kleine Oktopus
+Lives at the bottom of the Hosts page when there is room: walks around, types, sleeps. Click it, pick it up and carry it around. Off: it stays away.	Lebt unten auf der Hosts-Seite, wenn Platz ist: läuft herum, tippt, schläft. Klick sie an, heb sie hoch und trag sie herum. Aus: sie bleibt weg.
+Shelly: calm	Shelly: ruhig
+Add starter snippets	Starter-Snippets hinzufügen
+A few useful ones: update the system safely in tmux, disk space, Docker, logs	Ein paar nützliche: System sicher in tmux aktualisieren, Speicherplatz, Docker, Logs
+Opens the file in your editor; every save is sent back to the host (it overwrites the file there)	Öffnet die Datei in deinem Editor; jedes Speichern geht zurück auf den Host (und überschreibt dort die Datei)
+saved back to the host when you save	wird beim Speichern zurück auf den Host gelegt
+Split view with	Geteilte Ansicht mit
+End split view	Geteilte Ansicht beenden
+visible	sichtbar
+Pages of the vault	Seiten des Tresors
+A shell on this PC	Eine Shell auf diesem PC
+Routers, switches, microcontrollers	Router, Switches, Mikrocontroller
+For old devices without SSH	Für alte Geräte ohne SSH
+With a code or link someone gave you	Mit einem Code oder Link, den dir jemand gegeben hat
+Connect to a host	Mit einem Host verbinden
+Hosts that share their settings	Hosts, die ihre Einstellungen teilen
+Import hosts	Hosts importieren
+The OpenSSH config of this PC	Die OpenSSH-Konfiguration dieses PCs
+A PuTTY export, MobaXterm or a CSV list	Ein PuTTY-Export, MobaXterm oder eine CSV-Liste
+The sessions PuTTY saved here	Die Sitzungen, die PuTTY hier gespeichert hat
+For OpenSSH, Termux, ConnectBot and more	Für OpenSSH, Termux, ConnectBot und mehr
+Your servers and groups	Deine Server und Gruppen
+SSH keys and identities	SSH-Schlüssel und Identitäten
+Tunnels to services behind a host	Tunnel zu Diensten hinter einem Host
+Commands you use often	Befehle, die du oft brauchst
+The server keys you trusted	Die Serverschlüssel, denen du vertraut hast
+Connections, recordings, agent activity	Verbindungen, Mitschnitte, Agenten-Aktivität
+Language, security, sync, updates	Sprache, Sicherheit, Sync, Updates
+Docker…	Docker…
+Shows the Docker containers of this host: start, stop, restart and read their logs	Zeigt die Docker-Container dieses Hosts: starten, stoppen, neu starten und ihre Logs lesen
+Use sudo	sudo verwenden
+Sure?	Sicher?
+Last log lines of	Letzte Log-Zeilen von
+Close log	Log schließen
+There are no containers on this host.	Auf diesem Host gibt es keine Container.
+Type in all tabs at once	In allen Tabs gleichzeitig tippen
+Everything you type goes to every open session, until you stop it	Alles, was du tippst, geht an jede offene Sitzung, bis du es beendest
+Explain what is on screen (AI)	Erklären, was auf dem Bildschirm steht (KI)
+Sends the text the terminal shows to the AI assistant and asks what it means and what to do	Schickt den Text des Terminals an den KI-Assistenten und fragt, was es bedeutet und was zu tun ist
+Typing goes to all open sessions:	Getippt wird in alle offenen Sitzungen:
+No answer from the host for	Keine Antwort vom Host seit
+A bad line. tmux (host menu) keeps a running update safe.	Schlechte Leitung. tmux (Host-Menü) hält ein laufendes Update am Leben.
+Keep it alive next time (tmux)	Beim nächsten Mal am Leben halten (tmux)
+The commands you started may still be running on the host. With tmux they carry on, and you pick them up again when you reconnect.	Die Befehle, die du gestartet hast, laufen auf dem Host vielleicht noch. Mit tmux laufen sie weiter, und du nimmst sie nach dem Wiederverbinden wieder auf.
+Import from another client…	Aus anderem Programm importieren…
+A PuTTY export (.reg), a MobaXterm session file (.mxtsessions) or a CSV list	Ein PuTTY-Export (.reg), eine MobaXterm-Sitzungsdatei (.mxtsessions) oder eine CSV-Liste
+Import from PuTTY on this PC	Aus PuTTY auf diesem PC importieren
+Export hosts	Hosts exportieren
+As OpenSSH config…	Als OpenSSH-Config…
+For OpenSSH, Termux, ConnectBot and most other SSH programs	Für OpenSSH, Termux, ConnectBot und die meisten anderen SSH-Programme
+As CSV list…	Als CSV-Liste…
+For PuTTY (.reg)…	Für PuTTY (.reg)…
+Fill in the snippet	Snippet ausfüllen
+Write {{name}} (or {{name:default}}) where Shellport should ask for a value before the snippet runs.	Schreibe {{name}} (oder {{name:Vorgabe}}) dorthin, wo Shellport vor dem Ausführen nach einem Wert fragen soll.
+Show which hosts answer	Anzeigen, welche Hosts antworten
+While the Hosts page is open, Shellport tries every 45 seconds to connect to each host's SSH port (nothing is sent) and shows a small dot: green answers, red does not. Hosts behind a jump host or proxy are skipped.	Solange die Hosts-Seite offen ist, versucht Shellport alle 45 Sekunden, sich mit dem SSH-Port jedes Hosts zu verbinden (es wird nichts gesendet) und zeigt einen kleinen Punkt: grün antwortet, rot nicht. Hosts hinter einem Jump-Host oder Proxy werden übersprungen.
+Offer the last session's tabs	Tabs der letzten Sitzung anbieten
+At start, Shellport asks whether to reopen the hosts that were open when you closed it. It never connects by itself.	Beim Start fragt Shellport, ob die Hosts wieder geöffnet werden sollen, die beim Schließen offen waren. Es verbindet sich nie von selbst.
+Wake up…	Aufwecken…
+Attach tmux when connecting	Beim Verbinden tmux anhängen
+Don't attach tmux	tmux nicht mehr anhängen
+Send wake-up	Aufwecksignal senden
+Reopen	Wieder öffnen
+Allow sudo requests	sudo-Anfragen erlauben
+An agent can ask to run one command with administrator rights (sudo). You are asked for every single command, even when the confirmation above is off, and the agent never sees a password.	Ein Agent kann anfragen, einen Befehl mit Administratorrechten (sudo) auszuführen. Du wirst bei jedem einzelnen Befehl gefragt, auch wenn die Rückfrage oben aus ist, und der Agent sieht nie ein Passwort.
+With an app password, agents can work once you have unlocked Shellport, even after you close it or it locks itself. Restarting the PC or locking Shellport yourself stops them at once.	Mit App-Passwort können Agenten arbeiten, sobald du Shellport einmal entsperrt hast, auch nach dem Schließen oder der automatischen Sperre. Ein Neustart des PCs oder das Sperren von Shellport per Hand stoppt sie sofort.
+Let agents go on after Shellport is closed	Agenten auch bei geschlossenem Shellport arbeiten lassen
+After you unlock Shellport once, agents keep working even when it is closed or locks itself when idle, until you restart the PC or lock Shellport yourself. The key then stays on this PC, protected by Windows for your user only.	Nachdem du Shellport einmal entsperrt hast, arbeiten Agenten auch bei geschlossener App oder nach der automatischen Sperre weiter, bis du den PC neu startest oder Shellport selbst sperrst. Der Schlüssel bleibt dann auf diesem PC, von Windows nur für dein Benutzerkonto geschützt.
+Test the port	Port testen
+Save a backup…	Backup speichern…
+Restore a backup…	Backup wiederherstellen…
+Save a backup	Backup speichern
+Restore a backup	Backup wiederherstellen
+Password for the backup	Passwort für das Backup
+Password of the backup	Passwort des Backups
+Repeat the password	Passwort wiederholen
+Save…	Speichern…
+Restore	Wiederherstellen
+Saves all hosts, keys, snippets and rules in one file, protected with its own password: the way out if your server is ever gone. Restoring adds the saved items back and replaces items with the same name; nothing else is deleted, and a copy of the current vault is kept first.	Speichert alle Hosts, Schlüssel, Snippets und Regeln in einer Datei mit eigenem Passwort: der Ausweg, falls dein Server einmal weg ist. Beim Wiederherstellen kommen die gespeicherten Einträge zurück und gleiche Einträge werden ersetzt; sonst wird nichts gelöscht, und vorher bleibt eine Kopie des aktuellen Tresors erhalten.
+The file holds your hosts, keys, passwords and snippets, protected with the password you choose here. Without it nobody can read the file, not even Shellport. Keep the password safe.	Die Datei enthält deine Hosts, Schlüssel, Passwörter und Snippets, geschützt mit dem Passwort, das du hier wählst. Ohne es kann niemand die Datei lesen, auch Shellport nicht. Bewahre das Passwort sicher auf.
+Enter the password this backup was saved with. Its items are added to your vault; items with the same name are replaced by the saved ones. Nothing else is deleted, and a copy of your current vault is kept first.	Gib das Passwort ein, mit dem dieses Backup gespeichert wurde. Seine Einträge kommen in deinen Tresor; gleiche Einträge werden durch die gespeicherten ersetzt. Sonst wird nichts gelöscht, und vorher bleibt eine Kopie deines aktuellen Tresors erhalten.
+Favorites and recent	Favoriten und zuletzt verbunden
+Add to favorites	Zu den Favoriten
+Remove from favorites	Aus den Favoriten entfernen
+Open tab	Offener Tab
+Run in this tab	In diesem Tab ausführen
+Page	Seite
+Action	Aktion
+New local terminal	Neues lokales Terminal
+Search hosts, tabs and pages…	Hosts, Tabs und Seiten suchen…
+A shell that is not in bracketed-paste mode runs each pasted line at once. Shellport shows what you are about to paste first.	Eine Shell ohne „Bracketed Paste“ führt jede eingefügte Zeile sofort aus. Shellport zeigt vorher, was eingefügt wird.
+Paste this text?	Diesen Text einfügen?
+The shell runs what you paste as soon as it sees a line break.	Die Shell führt den Text aus, sobald sie einen Zeilenumbruch sieht.
+Only quiet things and long pauses, no flying and no shooting.	Nur ruhige Sachen und lange Pausen, kein Fliegen und kein Schießen.
+Technical details	Technische Details
+Taking longer than usual. Is the host online and the address right?	Dauert länger als üblich. Ist der Host online und die Adresse richtig?
+With an app password, agents can work while Shellport is open and unlocked. Locking or closing Shellport stops them at once.	Mit App-Passwort können Agenten arbeiten, solange Shellport geöffnet und entsperrt ist. Sperren oder Schließen von Shellport stoppt sie sofort.
+# features page
+Features	Funktionen
+Switch features on or off	Funktionen ein- oder ausschalten
+Everything is on by default. Switch off what you do not use: its buttons and menu entries disappear. Nothing is deleted, and it comes back when you switch it on again.	Alles ist standardmäßig an. Schalte aus, was du nicht brauchst: Die Knöpfe und Menüeinträge verschwinden dann. Nichts wird gelöscht, und es kommt zurück, wenn du es wieder einschaltest.
+Share a session	Sitzung teilen
+Let a helper join a terminal with a code or a link, also in a browser. Off: no share buttons and no joining.	Ein Helfer kann einem Terminal mit Code oder Link beitreten, auch im Browser. Aus: keine Teilen-Knöpfe und kein Beitreten.
+The assistant panel and \"Explain what is on screen\" in the terminal menu.	Das Assistenten-Fenster und \"Erkläre, was auf dem Bildschirm steht\" im Terminal-Menü.
+Docker	Docker
+The Docker view of a host: containers, start, stop, logs.	Die Docker-Ansicht eines Hosts: Container, Start, Stopp, Logs.
+Wake-on-LAN	Wake-on-LAN
+Waking a host that is switched off, from the host menu.	Einen ausgeschalteten Host aus dem Host-Menü aufwecken.
+Split view	Geteilte Ansicht
+Several sessions side by side in one window.	Mehrere Sitzungen nebeneinander in einem Fenster.
+Lives at the bottom of the Hosts page when there is room.	Wohnt unten auf der Hosts-Seite, wenn Platz ist.
+A small dot on each host card.	Ein kleiner Punkt auf jeder Host-Karte.
+At start, Shellport asks whether to reopen the hosts that were open.	Beim Start fragt Shellport, ob die zuletzt offenen Hosts wieder geöffnet werden sollen.
+More switches are on the other pages: General (reconnecting, closing tabs), Keyboard (shortcuts and mouse), AI agents (what an agent may do) and Security.	Weitere Schalter findest du auf den anderen Seiten: Allgemein (Wiederverbinden, Tabs schließen), Tastatur (Kürzel und Maus), KI-Agenten (was ein Agent darf) und Sicherheit.
+Restart	Neu starten
+Secure channel	Sicherer Kanal
+The connection could not be made.	Die Verbindung konnte nicht hergestellt werden.
+The session is over.	Die Sitzung ist beendet.
+This PC	Dieser PC
+Lock Shellport now	Shellport jetzt sperren
+Favorites	Favoriten
+A row with the hosts you connected to last, at the top of the Hosts page.	Eine Reihe mit den Hosts, mit denen du zuletzt verbunden warst, oben auf der Hosts-Seite.
+A row with your favourite hosts (right click a host to add it).	Eine Reihe mit deinen Favoriten (Rechtsklick auf einen Host, um ihn hinzuzufügen).
+Hosts inside group cards	Hosts in den Gruppenkarten
+The first hosts of a group are listed on its card.	Die ersten Hosts einer Gruppe stehen auf ihrer Karte.
+Edit in my editor	In meinem Editor bearbeiten
+opens in your editor	Öffnet sich in deinem Editor
+took {va}	dauerte {va}
+{va} left	noch {va}
+On TrueNAS SCALE the server runs as an app, not through Docker Compose:	Auf TrueNAS SCALE läuft der Server als App, nicht über Docker Compose:
+TrueNAS guide	TrueNAS-Anleitung
+# settings rework
+Language and device	Sprache und Gerät
+Connections	Verbindungen
+Keepalive	Keepalive
+Seconds between signs of life that keep idle connections from being dropped by routers and firewalls. 0 = off.	Sekunden zwischen Lebenszeichen, damit Router und Firewalls ruhende Verbindungen nicht trennen. 0 = aus.
+Files	Dateien
+Downloads in SFTP go to this folder. Empty: the system's Downloads folder. Pasting on the left side (Ctrl+V) puts files into the folder open there.	Downloads aus SFTP landen in diesem Ordner. Leer: der Downloads-Ordner des Systems. Einfügen auf der linken Seite (Strg+V) legt Dateien in den dort geöffneten Ordner.
+Hosts page and look	Hosts-Seite und Aussehen
+No key needed. Shellport asks the Claude program (Claude Code) on this PC, where you sign in with your own Claude account once. Your login stays there; Shellport never sees it.	Kein Schlüssel nötig. Shellport fragt das Claude-Programm (Claude Code) auf diesem PC, in dem du dich einmal mit deinem Claude-Konto anmeldest. Deine Anmeldung bleibt dort; Shellport sieht sie nie.
+Check for Claude on this PC	Claude auf diesem PC suchen
+Remove key	Schlüssel entfernen
+The key stays on this computer in a protected file.	Der Schlüssel bleibt in einer geschützten Datei auf diesem Computer.
+Allow Claude to run commands by itself	Claude darf Befehle selbst ausführen
+Adds a tick box "Let Claude run commands itself" to the panel. When ticked, Claude types its commands into the terminal, you watch them run, it reads the output and carries on (at most 10 in a row; risky commands are never run; Stop ends it). The output on screen is sent to the AI service. Off by default.	Fügt dem Panel ein Kästchen „Claude Befehle selbst ausführen lassen“ hinzu. Ist es angehakt, tippt Claude seine Befehle ins Terminal, du siehst sie laufen, es liest die Ausgabe und macht weiter (höchstens 10 hintereinander; riskante Befehle laufen nie; Stopp beendet es). Die Ausgabe auf dem Bildschirm geht an den KI-Dienst. Standardmäßig aus.
+Send the terminal text along	Terminal-Text mitschicken
+Adds the last lines of the terminal to each question, so answers fit what you see. Whatever is on screen is sent to the AI service.	Hängt die letzten Zeilen des Terminals an jede Frage, damit die Antworten zu dem passen, was du siehst. Alles, was auf dem Bildschirm steht, geht an den KI-Dienst.
+Agent commands are listed under Logs (protocol "agent"). Hosts need a saved host key: connect once yourself first.	Befehle von Agenten stehen unter Protokolle (Protokoll „agent“). Hosts brauchen einen gespeicherten Host-Schlüssel: verbinde dich vorher einmal selbst.
+Shellport updates	Shellport-Updates
+Installed version {va}	Installierte Version {va}
+Every few hours, from your update server (your sync server unless set below)	Alle paar Stunden, von deinem Update-Server (dein Sync-Server, wenn unten nichts anderes steht)
+A found update is installed right after Shellport starts, before any session is open. Otherwise the Update button appears at the top.	Ein gefundenes Update wird gleich nach dem Start installiert, bevor eine Sitzung offen ist. Sonst erscheint oben der Update-Knopf.
+Beta gets new versions earlier.	Beta bekommt neue Versionen früher.
+Update server and signature	Update-Server und Signatur
+Only if you run your own update server or sign your releases.	Nur wenn du einen eigenen Update-Server betreibst oder deine Versionen signierst.
+Change…	Ändern…
+Shellport	Shellport
+SSH, SFTP, tunnels, jump hosts, console sharing and end-to-end encrypted sync with your own server. No subscriptions, no limits.	SSH, SFTP, Tunnel, Jump-Hosts, Konsole teilen und Ende-zu-Ende-verschlüsselter Sync mit deinem eigenen Server. Kein Abo, keine Grenzen.
+Version {va}	Version {va}
+Data folder	Datenordner
+Reset	Zurücksetzen
+Reset settings	Einstellungen zurücksetzen
+Puts every setting back to how it was at the first start. Hosts, keys and your account stay.	Setzt jede Einstellung auf den Stand des ersten Starts zurück. Hosts, Schlüssel und dein Konto bleiben.
+Reset…	Zurücksetzen…
+On Linux, Shellport comes as a .deb package (Debian, Ubuntu, Mint), an .rpm (Fedora) or as a folder with install.sh for other distributions. Remove it with your package manager or uninstall.sh.	Unter Linux gibt es Shellport als .deb-Paket (Debian, Ubuntu, Mint), als .rpm (Fedora) oder als Ordner mit install.sh für andere Distributionen. Entfernen geht mit der Paketverwaltung oder uninstall.sh.
+Access key (only if your server asks for one)	Zugangsschlüssel (nur wenn dein Server einen verlangt)
+Working…	Arbeitet…
+Change app password	App-Passwort ändern
+Turn off app password	App-Passwort ausschalten
+Your vault is encrypted, but the key lies next to it. An app password locks everything: it is asked for at start and after the idle time, and the key is no longer stored without it.	Dein Tresor ist verschlüsselt, aber der Schlüssel liegt daneben. Ein App-Passwort sperrt alles: Es wird beim Start und nach der Ruhezeit verlangt, und der Schlüssel wird nicht mehr ohne es gespeichert.
+Without an app password the key of your vault lies next to it again.	Ohne App-Passwort liegt der Schlüssel deines Tresors wieder daneben.
+There is no way to recover the vault without the app password. Keep it safe; your synced account and server are not affected.	Ohne das App-Passwort lässt sich der Tresor nicht wiederherstellen. Bewahre es sicher auf; dein Sync-Konto und dein Server sind davon nicht betroffen.
+Pick one of your hosts that has Docker (your NAS, a home server or a rented server). Shellport signs in over SSH, copies the server there, starts it with Docker Compose and fills in the address and invite code on the Sync page. Then you only create your account.	Wähle einen deiner Hosts mit Docker (dein NAS, ein Heimserver oder ein gemieteter Server). Shellport meldet sich per SSH an, kopiert den Server dorthin, startet ihn mit Docker Compose und trägt Adresse und Einladungscode auf der Sync-Seite ein. Dann legst du nur noch dein Konto an.
+(any free port; 8080 is often taken on a NAS)	(irgendein freier Port; 8080 ist auf einem NAS oft belegt)
+Signs in to the host the server runs on, copies the newest server version there and rebuilds it with Docker Compose. Accounts, data, invite code and port stay as they are.	Meldet sich auf dem Host an, auf dem der Server läuft, kopiert die neueste Server-Version dorthin und baut ihn mit Docker Compose neu. Konten, Daten, Einladungscode und Port bleiben, wie sie sind.
+To use your server from anywhere: point a domain at the host, open ports 80 and 443, type the domain here. Shellport adds HTTPS with an automatic certificate, closes the plain port to the outside, allows sign-up only with the invite code and moves your account to the domain.	Um deinen Server von überall zu nutzen: Lass eine Domain auf den Host zeigen, öffne die Ports 80 und 443 und gib die Domain hier ein. Shellport richtet HTTPS mit automatischem Zertifikat ein, schließt den einfachen Port nach außen, erlaubt Registrierung nur mit Einladungscode und zieht dein Konto auf die Domain um.
+Domain	Domain
+Behind your own web server	Hinter deinem eigenen Webserver
+If the host already serves websites, let your own web server (nginx, Apache, Caddy) pass requests on. Shellport then listens only on this host, on a high port nobody can reach from outside, and answers only requests that carry a secret access key, which only your Shellport apps have. Everything else gets nothing.	Wenn der Host schon Webseiten ausliefert, lass deinen eigenen Webserver (nginx, Apache, Caddy) die Anfragen weiterreichen. Shellport lauscht dann nur auf diesem Host, auf einem hohen Port, den von außen niemand erreicht, und antwortet nur auf Anfragen mit einem geheimen Zugangsschlüssel, den nur deine Shellport-Apps haben. Alles andere bekommt nichts.
+Random	Zufällig
+This is what happens	Das passiert
+Shellport signs in to the host over SSH.	Shellport meldet sich per SSH auf dem Host an.
+The server is restarted so that it only listens on 127.0.0.1:{port} of the host. Nobody from outside can reach that port any more.	Der Server wird neu gestartet und lauscht nur noch auf 127.0.0.1:{port} des Hosts. Von außen erreicht diesen Port niemand mehr.
+A long secret access key is created. The server answers every request without it with an empty 404 page.	Es wird ein langer geheimer Zugangsschlüssel erzeugt. Jede Anfrage ohne ihn beantwortet der Server mit einer leeren 404-Seite.
+This device gets the key by itself. Other devices need it typed in once when they sign in.	Dieses Gerät bekommt den Schlüssel von selbst. Andere Geräte brauchen ihn einmal beim Anmelden.
+Your accounts and synced data stay as they are.	Deine Konten und synchronisierten Daten bleiben, wie sie sind.
+Until your web server passes requests on (you get ready lines for nginx, Apache and Caddy), the server is not reachable from other devices, and sync from here stops working until you enter the new address.	Bis dein Webserver die Anfragen weiterreicht (du bekommst fertige Zeilen für nginx, Apache und Caddy), ist der Server von anderen Geräten nicht erreichbar, und der Sync von hier geht erst wieder, wenn du die neue Adresse einträgst.
+Yes, put it behind my web server	Ja, hinter meinen Webserver stellen
+Your web server settings	Einstellungen für deinen Webserver
+Back to my own network	Zurück ins eigene Netzwerk
+Undo "behind my web server": the server listens on the host's normal address again (for example http://192.168.1.20:18080), no access key is asked for and no web server is needed. Accounts and synced data stay.	Macht „hinter meinem Webserver“ rückgängig: Der Server lauscht wieder auf der normalen Adresse des Hosts (zum Beispiel http://192.168.1.20:18080), es wird kein Zugangsschlüssel verlangt und kein Webserver gebraucht. Konten und synchronisierte Daten bleiben.
+The server is restarted and listens on port {port} of the host for every device in your network.	Der Server wird neu gestartet und lauscht auf Port {port} des Hosts für jedes Gerät in deinem Netzwerk.
+The access key is switched off; requests no longer need it.	Der Zugangsschlüssel wird abgeschaltet; Anfragen brauchen ihn nicht mehr.
+Your accounts and synced data stay. This device uses the plain address from now on.	Deine Konten und synchronisierten Daten bleiben. Dieses Gerät nutzt ab jetzt die einfache Adresse.
+Other devices that used the web server's address must be given the plain address (Settings → Sync). Remove the entry from your web server if you do not need it any more.	Andere Geräte, die die Adresse des Webservers nutzten, brauchen die einfache Adresse (Einstellungen → Sync). Entferne den Eintrag aus deinem Webserver, wenn du ihn nicht mehr brauchst.
+Do not open this port to the internet: without the key and HTTPS it is only meant for your own network.	Öffne diesen Port nicht ins Internet: Ohne Schlüssel und HTTPS ist er nur für dein eigenes Netzwerk gedacht.
+Yes, switch back	Ja, zurückstellen
+Updates for your devices	Updates für deine Geräte
+Publish {va}	{va} veröffentlichen
+Remove the server	Server entfernen
+Takes the Shellport server off the host again and deletes everything of it: the running server, all accounts and everything synced to it, its settings and its files. This cannot be undone. Your hosts, keys and snippets stay on your devices; Shellport on them just has no server any more.	Nimmt den Shellport-Server wieder vom Host und löscht alles davon: den laufenden Server, alle Konten und alles, was dorthin synchronisiert wurde, seine Einstellungen und seine Dateien. Das lässt sich nicht rückgängig machen. Deine Hosts, Schlüssel und Snippets bleiben auf deinen Geräten; Shellport dort hat nur keinen Server mehr.
+type DELETE to confirm	zur Bestätigung DELETE eintippen
+Delete the server from the host	Server vom Host löschen
+All shortcuts	Alle Tastenkürzel
+To put a new version on your server for your devices, use Server > Updates for your devices.	Um eine neue Version für deine Geräte auf deinen Server zu legen, nimm Server > Updates für deine Geräte.
+Puts every setting back to how it was at the first start. Your hosts, keys and account stay, and so do favourites, Wake-on-LAN addresses, tmux hosts, the device name and the server address.	Setzt jede Einstellung auf den Stand des ersten Starts zurück. Deine Hosts, Schlüssel und dein Konto bleiben, ebenso Favoriten, Wake-on-LAN-Adressen, tmux-Hosts, der Gerätename und die Serveradresse.
+Yes, reset	Ja, zurücksetzen
+Done	Fertig
+Change the app password	App-Passwort ändern
+Asks for the password again right away.	Fragt sofort wieder nach dem Passwort.
+Lock	Sperren
+Turn off the app password	App-Passwort ausschalten
+Turn off…	Ausschalten…
+Protect with an app password	Mit einem App-Passwort schützen
+Turn on…	Einschalten…
+SSH host keys are checked against Known Hosts: a changed key stops the connection and shows both fingerprints. Everything synced to your server is encrypted on this device first; the server never sees keys, passwords or host names.	SSH-Host-Schlüssel werden mit den Bekannten Hosts verglichen: Ein geänderter Schlüssel stoppt die Verbindung und zeigt beide Fingerabdrücke. Alles, was auf deinen Server synchronisiert wird, wird zuerst auf diesem Gerät verschlüsselt; der Server sieht nie Schlüssel, Passwörter oder Hostnamen.
+Only for a server inside your own network that has no public certificate. Anyone on the network path could read and change what is sent, so keep this off for a server on the internet.	Nur für einen Server in deinem eigenen Netzwerk ohne öffentliches Zertifikat. Wer im Netzwerkweg sitzt, könnte Gesendetes lesen und ändern; lass es für einen Server im Internet also aus.
+Warning: connections to your server are not verified while this is on.	Achtung: Verbindungen zu deinem Server werden nicht geprüft, solange das an ist.
+Locking	Sperren
+Lock after	Sperren nach
+The password is asked for again after this much time without use.	Nach dieser Zeit ohne Benutzung wird wieder nach dem Passwort gefragt.
+never	nie
+{va} minutes without use	{va} Minuten ohne Benutzung
+Ask for the password	Passwort abfragen
+every time Shellport starts	bei jedem Start von Shellport
+only after the PC was restarted	nur nach einem Neustart des PCs
+Shellport opens without asking until you restart the PC (a shutdown with Windows fast startup does not count as a restart). "Lock now" and the idle lock still ask. Anyone who can use your PC while you are signed in can open Shellport then.	Shellport öffnet ohne Nachfrage, bis du den PC neu startest (ein Herunterfahren mit Windows-Schnellstart zählt nicht als Neustart). „Jetzt sperren“ und die Ruhesperre fragen weiterhin. Wer in dieser Zeit deinen PC benutzen kann, kann Shellport öffnen.
+Unlock with Windows Hello	Mit Windows Hello entsperren
+Fingerprint, face or PIN of this PC instead of typing the password. Windows confirms it; the key stays protected for your Windows user.	Fingerabdruck, Gesicht oder PIN dieses PCs statt das Passwort zu tippen. Windows bestätigt es; der Schlüssel bleibt für deinen Windows-Benutzer geschützt.
+Windows Hello is not set up on this PC (Windows Settings → Accounts → Sign-in options).	Windows Hello ist auf diesem PC nicht eingerichtet (Windows-Einstellungen → Konten → Anmeldeoptionen).
+This device already has it. Enter it on every other device when you sign in (field "Access key"). It is not shown again after you leave this page.	Dieses Gerät hat ihn schon. Gib ihn auf jedem anderen Gerät beim Anmelden ein (Feld „Zugangsschlüssel“). Nach dem Verlassen dieser Seite wird er nicht mehr angezeigt.
+Your domain (as the web server knows it)	Deine Domain (wie der Webserver sie kennt)
+Add one of these to the web server's configuration for that domain, then reload it. HTTPS (your certificate) stays with the web server. It only lets requests with the key header through and only the paths the app uses.	Füge eines davon der Konfiguration des Webservers für diese Domain hinzu und lade ihn neu. HTTPS (dein Zertifikat) bleibt beim Webserver. Er lässt nur Anfragen mit dem Schlüssel-Header durch und nur die Pfade, die die App nutzt.
+Public address once the web server is set up	Öffentliche Adresse, sobald der Webserver eingerichtet ist
+Version {va} · up to date	Version {va} · aktuell
+Version {va} · update available	Version {va} · Update verfügbar
+Status and update	Status und Update
+{va} · version {vb} · up to date	{va} · Version {vb} · aktuell
+{va} · version {vb} · an older version: update it for the newest security and features (console sharing needs it)	{va} · Version {vb} · eine ältere Version: Aktualisiere sie für die neueste Sicherheit und die neuesten Funktionen (das Teilen der Konsole braucht es)
+{va} · version {vb} · an update is available	{va} · Version {vb} · ein Update ist verfügbar
+Update the server	Server aktualisieren
+Copies the newest server version to its host and rebuilds it. Accounts, data, invite code and port stay.	Kopiert die neueste Server-Version auf seinen Host und baut ihn neu. Konten, Daten, Einladungscode und Port bleiben.
+Update…	Aktualisieren…
+Addresses and access	Adressen und Zugang
+Only needed to reach the server from outside your home network, or behind a web server you already run.	Nur nötig, um den Server von außerhalb deines Heimnetzes zu erreichen oder hinter einem Webserver, den du schon betreibst.
+Your server is already reachable with HTTPS.	Dein Server ist schon mit HTTPS erreichbar.
+Active	Aktiv
+Use a domain with an automatic certificate, to reach the server from anywhere.	Eine Domain mit automatischem Zertifikat nutzen, um den Server von überall zu erreichen.
+Set up…	Einrichten…
+Let nginx, Apache or Caddy pass requests on; Shellport then listens only on the host itself.	nginx, Apache oder Caddy reichen die Anfragen weiter; Shellport lauscht dann nur auf dem Host selbst.
+Web server settings	Webserver-Einstellungen
+The access key and the lines for your web server.	Der Zugangsschlüssel und die Zeilen für deinen Webserver.
+Show…	Anzeigen…
+Undo "behind my web server": the plain address of the host again, no key.	Macht „hinter meinem Webserver“ rückgängig: wieder die einfache Adresse des Hosts, ohne Schlüssel.
+Switch back…	Zurückstellen…
+Puts this Shellport on your server, so every device signed in to it finds it as an update.	Legt dieses Shellport auf deinen Server, damit jedes dort angemeldete Gerät es als Update findet.
+Get a server	Einen Server bekommen
+Set up a server on one of your hosts	Server auf einem deiner Hosts einrichten
+Pick a host with Docker (a NAS, a home server, a rented server). Shellport does the rest over SSH.	Wähle einen Host mit Docker (ein NAS, ein Heimserver, ein gemieteter Server). Den Rest erledigt Shellport per SSH.
+I already have a server	Ich habe schon einen Server
+Enter its address and sign in on the Sync page.	Gib seine Adresse ein und melde dich auf der Sync-Seite an.
+Go to Sync	Zu Sync
+Guides	Anleitungen
+Step by step, for setting a server up by hand (in German).	Schritt für Schritt, um einen Server von Hand einzurichten (auf Deutsch).
+Server guide	Server-Anleitung
+With Docker Compose on any host.	Mit Docker Compose auf einem beliebigen Host.
+On TrueNAS SCALE the server runs as an app.	Auf TrueNAS SCALE läuft der Server als App.
+Deletes the server and everything on it from its host. This cannot be undone.	Löscht den Server und alles darauf von seinem Host. Das lässt sich nicht rückgängig machen.
+Remove…	Entfernen…
+What is happening	Was gerade passiert
+Dismiss	Ausblenden
+Not connected	Nicht verbunden
+Not answering	Antwortet nicht
+Your own server	Dein eigener Server
+Optional. With a server of your own your devices sync, you can share sessions over the internet and hand out Shellport updates. Everything else works without it.	Optional. Mit einem eigenen Server synchronisieren sich deine Geräte, du kannst Sitzungen übers Internet teilen und Shellport-Updates verteilen. Alles andere geht auch ohne.
+Status	Status
+Your devices	Deine Geräte
+{va} items stored on the server	{va} Einträge auf dem Server gespeichert
+Server settings…	Server-Einstellungen…
+Account	Konto
+Change the password of your sync account.	Das Passwort deines Sync-Kontos ändern.
+Stops syncing on this device. Your data stays here.	Beendet den Sync auf diesem Gerät. Deine Daten bleiben hier.
+With an account on your server.	Mit einem Konto auf deinem Server.
+Sign in…	Anmelden…
+A new account on your server. You need its address, and an invite code if it asks for one.	Ein neues Konto auf deinem Server. Du brauchst seine Adresse und, falls er danach fragt, einen Einladungscode.
+Create account…	Konto erstellen…
+No server yet?	Noch keinen Server?
+Set up a server	Server einrichten
+A server of your own is a small program on a NAS or a rented server. Shellport can set it up for you over SSH.	Ein eigener Server ist ein kleines Programm auf einem NAS oder gemieteten Server. Shellport kann ihn per SSH für dich einrichten.
+Sync failed	Sync fehlgeschlagen
+Signed in	Angemeldet
+Not signed in	Nicht angemeldet
+Keeps your hosts, groups, keys, tunnels, snippets and known hosts the same on all your devices, through a server of your own. Everything is encrypted on your device first. Optional.	Hält deine Hosts, Gruppen, Schlüssel, Tunnel, Snippets und bekannten Hosts auf all deinen Geräten gleich, über einen eigenen Server. Alles wird zuerst auf deinem Gerät verschlüsselt. Optional.
+Your account and what is synced	Dein Konto und was synchronisiert wird
+68 themes, light and dark	68 Themen, hell und dunkel
+How much of the output stays to scroll back through.	Wie viel der Ausgabe zum Zurückscrollen erhalten bleibt.
+The screen flashes briefly when a program rings the bell.	Der Bildschirm blitzt kurz auf, wenn ein Programm die Glocke läutet.
+Shell	Shell
+For terminals on this computer and what is told to the host.	Für Terminals auf diesem Computer und was dem Host mitgeteilt wird.
+Off: Ctrl+A goes to the shell ("start of line"). Ctrl+Shift+A always selects all.	Aus: Strg+A geht an die Shell („Zeilenanfang“). Strg+Umschalt+A wählt immer alles aus.
+Ctrl+Shift+T new terminal, Ctrl+Shift+W close tab, Ctrl+Shift+F search, Ctrl+Tab next tab, Alt+1…9 jump to a tab	Strg+Umschalt+T neues Terminal, Strg+Umschalt+W Tab schließen, Strg+Umschalt+F Suche, Strg+Tab nächster Tab, Alt+1…9 zu einem Tab springen
+Copy and paste	Kopieren und Einfügen
+Ctrl+C removes the highlight	Strg+C entfernt die Markierung
+Instead of opening the menu	Statt das Menü zu öffnen
+Like on Linux terminals	Wie in Linux-Terminals
+Mouse	Maus
+How far the wheel scrolls the output.	Wie weit das Mausrad die Ausgabe scrollt.
+Keyboard shortcuts	Tastenkürzel
+Every shortcut of the terminal, the tabs and the find bar.	Alle Kürzel des Terminals, der Tabs und der Suchleiste.
+Language, device name, hosts page, connections, downloads	Sprache, Gerätename, Hosts-Seite, Verbindungen, Downloads
+Font, colours, cursor, scrollback, shell	Schrift, Farben, Cursor, Verlauf, Shell
+Shortcuts, copy and paste, mouse	Kürzel, Kopieren und Einfügen, Maus
+App password, locking, certificates, backup	App-Passwort, Sperren, Zertifikate, Backup
+Updates of Shellport	Updates von Shellport
+Version, folders, installation, reset	Version, Ordner, Installation, Zurücksetzen
+Set up, update or remove your own server	Eigenen Server einrichten, aktualisieren oder entfernen
+Sync	Sync
+Sync & server	Sync & Server
+How Shellport protects what is stored on this computer. Your vault is always encrypted; an app password also keeps its key out of reach.	Wie Shellport schützt, was auf diesem Computer gespeichert ist. Dein Tresor ist immer verschlüsselt; ein App-Passwort hält außerdem seinen Schlüssel unter Verschluss.
+App password on	App-Passwort an
+No app password	Kein App-Passwort
+Look	Aussehen
+folder	Ordner
+file	Datei
+Docker on {va}	Docker auf {va}
+Quick switcher for hosts, tabs, snippets and pages	Schnellwechsler für Hosts, Tabs, Snippets und Seiten
+Terminal and sessions	Terminal und Sitzungen
+tmux	tmux
+The tmux entry in the host menu, the offer after a lost line, and attaching tmux at login, so a running command survives a dropped line. Off: Shellport never starts tmux (the hosts you marked keep it for when you switch this on again).	Der tmux-Eintrag im Host-Menü, das Angebot nach einer verlorenen Leitung und das Anhängen von tmux beim Anmelden, damit ein laufender Befehl eine unterbrochene Leitung übersteht. Aus: Shellport startet nie tmux (die Hosts, die du markiert hast, behalten es für den Fall, dass du es wieder einschaltest).
+Quick switcher	Schnellwechsler
+Ctrl+K on the pages and Ctrl+Shift+P everywhere: one search field for hosts, tabs, snippets and pages.	Strg+K auf den Seiten und Strg+Umschalt+P überall: ein Suchfeld für Hosts, Tabs, Snippets und Seiten.
+Type into several tabs at once	In mehreren Tabs gleichzeitig tippen
+Ctrl+Shift+B and the terminal menu: what you type goes to every tab that takes part, with a red warning bar.	Strg+Umschalt+B und das Terminal-Menü: Was du tippst, geht an jeden Tab, der mitmacht, mit einer roten Warnleiste.
+Note when the line is slow	Hinweis bei langsamer Leitung
+A small note in the corner of the terminal when you type and nothing comes back for a few seconds. Not shown in full-screen programs.	Ein kleiner Hinweis in der Ecke des Terminals, wenn du tippst und einige Sekunden nichts zurückkommt. In Vollbild-Programmen wird er nicht gezeigt.
+Show the tabs further left	Tabs weiter links zeigen
+Show the tabs further right	Tabs weiter rechts zeigen
+{va} items	{va} Elemente
+{va} selected	{va} ausgewählt
+Upload {va} items	{va} Elemente hochladen
+Download {va} items	{va} Elemente herunterladen
+Delete {va} items…	{va} Elemente löschen…
+Delete {va} items?	{va} Elemente löschen?
+and {va} more	und {va} weitere
+Copy paths	Pfade kopieren
+Cut: {va} items. Paste them with Ctrl+V or a right-click.	Ausgeschnitten: {va} Elemente. Mit Strg+V oder Rechtsklick einfügen.
+Copied: {va} items. Paste them with Ctrl+V or a right-click.	Kopiert: {va} Elemente. Mit Strg+V oder Rechtsklick einfügen.
+Upload to {va}	Hochladen nach {va}
+Download to {va}	Herunterladen nach {va}
+Move into {va}	Verschieben in {va}
+Everything selected is deleted on the host, folders with everything in them. This cannot be undone.	Alles Ausgewählte wird auf dem Host gelöscht, Ordner mit ihrem ganzen Inhalt. Das lässt sich nicht rückgängig machen.
+Everything selected is deleted on this computer, folders with everything in them, not moved to the trash.	Alles Ausgewählte wird auf diesem Computer gelöscht, Ordner mit ihrem ganzen Inhalt, nicht in den Papierkorb verschoben.
+With administrator rights (sudo)	Mit Administratorrechten (sudo)
+Allow {va} for 10 minutes without asking	{va} 10 Minuten lang ohne Nachfrage erlauben
+Only for this agent and this host. Commands with sudo are still asked every time.	Nur für diesen Agenten und diesen Host. Befehle mit sudo werden weiterhin jedes Mal abgefragt.
+Declines by itself in {va} · Esc declines	Lehnt in {va} von selbst ab · Esc lehnt ab
+An AI agent asks for permission	Ein KI-Agent bittet um Erlaubnis
+An AI agent wants to run a command	Ein KI-Agent möchte einen Befehl ausführen
+on {va}	auf {va}
+on {va} ({vb})	auf {va} ({vb})
+Careful: this command can delete data or stop the system.	Achtung: Dieser Befehl kann Daten löschen oder das System anhalten.
+The agent's reason: {va}	Begründung des Agenten: {va}
+What happens	Was passiert
+Command	Befehl
+Copied	Kopiert
+Shellport – request from an AI agent	Shellport – Anfrage eines KI-Agenten
+Read only	Nur lesen
+Normal	Normal
+Full	Voll
+Inherited ({va})	Geerbt ({va})
+Rights per host	Rechte pro Host
+Read only: agents can only look (status, logs, files, commands that only read). Normal: they can change things, and ask first when the confirmation above is on. Full: they do not ask (sudo is still asked every time). A host follows its group unless it has its own setting.	Nur lesen: Agenten können nur nachsehen (Status, Logs, Dateien, Befehle, die nur lesen). Normal: Sie können etwas ändern und fragen vorher, wenn die Bestätigung oben an ist. Voll: Sie fragen nicht (sudo wird trotzdem jedes Mal gefragt). Ein Host folgt seiner Gruppe, außer er hat eine eigene Einstellung.
+No hosts are shared with agents yet.	Noch keine Hosts für Agenten freigegeben.
+Let an AI agent (Claude Code, Codex, Cursor or any MCP client) use your saved hosts: it can list them, run commands and copy files. Passwords and keys stay inside Shellport; the agent only sees names and addresses.	Lass einen KI-Agenten (Claude Code, Codex, Cursor oder jeden MCP-Client) deine gespeicherten Hosts nutzen: Er kann sie auflisten, Befehle ausführen und Dateien kopieren. Passwörter und Schlüssel bleiben in Shellport; der Agent sieht nur Namen und Adressen.
+Request from an AI agent	Anfrage eines KI-Agenten
+Declines by itself in {va}	Lehnt in {va} von selbst ab
+with administrator rights (sudo)	mit Administratorrechten (sudo)
+This can delete data or stop the system.	Das kann Daten löschen oder das System anhalten.
+Always allow this plugin on {va}	Dieses Plugin auf {va} immer erlauben
+Request from another program	Anfrage von einem anderen Programm
+Starts on this PC: {va}	Startet auf diesem PC: {va}
+This plugin was changed since you allowed it.	Dieses Plugin wurde geändert, seit du es erlaubt hast.
+Until the plugin changes. You can take it back in Settings, Plugins.	Bis sich das Plugin ändert. Zurücknehmen kannst du es unter Einstellungen, Plugins.
+"Always" lets the plugin run on that server without asking, for AI and for other programs. It ends by itself when the plugin changes.	Mit „Immer“ läuft das Plugin auf diesem Server ohne Nachfrage, für die KI und für andere Programme. Das endet von selbst, wenn sich das Plugin ändert.
+A right click on a server can start: {va}	Ein Rechtsklick auf einen Server kann starten: {va}
+Add a plugin…	Plugin hinzufügen…
+Allow this version	Diese Version erlauben
+Cannot be read	Nicht lesbar
+Changed since you allowed it	Geändert, seit du es erlaubt hast
+Folder with the plugin	Ordner mit dem Plugin
+It says it only reads. Shellport cannot check that: the script below is what counts.	Es sagt, es liest nur. Prüfen kann Shellport das nicht: Es zählt das Skript unten.
+Look at the change…	Änderung ansehen…
+Look at the script…	Skript ansehen…
+No plugins yet. A plugin is a folder with a plugin.json and its script.	Noch keine Plugins. Ein Plugin ist ein Ordner mit einer plugin.json und seinem Skript.
+Not set up	Nicht eingerichtet
+Open the plugins folder	Plugin-Ordner öffnen
+Read and set up…	Ansehen und einrichten…
+Runs on the server with administrator rights (sudo).	Läuft auf dem Server mit Administratorrechten (sudo).
+Runs on the server without administrator rights.	Läuft auf dem Server ohne Administratorrechte.
+Servers…	Server…
+Set up	Einrichten
+Starts nothing on this PC.	Startet nichts auf diesem PC.
+That could not be saved: {va}	Das ließ sich nicht speichern: {va}
+The folder could not be opened: {va}	Der Ordner ließ sich nicht öffnen: {va}
+The plugin changed since you allowed it, so every server asks at the moment.	Das Plugin hat sich geändert, seit du es erlaubt hast. Darum fragt im Moment jeder Server.
+The plugin changed while you were reading it. Look at it again.	Das Plugin hat sich geändert, während du es gelesen hast. Sieh es dir noch einmal an.
+The plugin could not be removed: {va}	Das Plugin ließ sich nicht entfernen: {va}
+The plugin was not added: {va}	Das Plugin wurde nicht hinzugefügt: {va}
+The program could not be started: {va}	Das Programm ließ sich nicht starten: {va}
+This deletes the folder {va} from this PC, and what you allowed for it. Your servers are not touched.	Das löscht den Ordner {va} von diesem PC und alles, was du dafür erlaubt hast. An deinen Servern ändert sich nichts.
+This plugin changed since you allowed it. Look at it in Settings, Plugins first.	Dieses Plugin hat sich geändert, seit du es erlaubt hast. Sieh es dir erst unter Einstellungen, Plugins an.
+This plugin is not the version you allowed. Its script, its description or its program on this PC changed. If you allow the new version, every server asks again.	Dieses Plugin ist nicht die Version, die du erlaubt hast. Sein Skript, seine Beschreibung oder sein Programm auf diesem PC hat sich geändert. Wenn du die neue Version erlaubst, fragt jeder Server wieder.
+This script contains commands that can delete data or stop the system.	Dieses Skript enthält Befehle, die Daten löschen oder das System anhalten können.
+This server is read only for AI. Allow this plugin there anyway	Dieser Server ist für die KI nur lesbar. Dieses Plugin dort trotzdem erlauben
+What changed in {va}	Was sich in {va} geändert hat
+You have no servers yet.	Du hast noch keine Server.
+not shared with AI	nicht für die KI freigegeben
+{va} is set up. It asks before it runs.	{va} ist eingerichtet. Es fragt, bevor es läuft.
+Your plugins	Deine Plugins
+A plugin is one fixed job for your servers, for example showing what fills the disk: a script that runs on the server and, if it wants, a program on this PC that reads the answer. Nothing is installed on the server. A plugin does nothing until you set it up here, and it asks before it runs until you allow it for a server.	Ein Plugin ist eine feste Aufgabe für deine Server, zum Beispiel zeigen, was die Platte voll macht: ein Skript, das auf dem Server läuft, und wenn es will ein Programm auf diesem PC, das die Antwort liest. Auf dem Server wird nichts installiert. Ein Plugin tut nichts, bis du es hier einrichtest, und es fragt vor jedem Lauf, bis du es für einen Server erlaubst.
+AI agents are switched off	KI-Agenten sind aus
+Plugins run for AI and for other programs only while AI agents are allowed.	Plugins laufen für die KI und für andere Programme nur, solange KI-Agenten erlaubt sind.
+Open AI agents	KI-Agenten öffnen
+Plugin	Plugin
+Plugins	Plugins
+Servers for this plugin	Server für dieses Plugin
+Remove the plugin	Plugin entfernen
+Ask every time	Jedes Mal fragen
+Always	Immer
+Fixed jobs for your servers, for you, your programs and AI	Feste Aufgaben für deine Server, für dich, deine Programme und die KI
+Fixed jobs for your servers that you set up yourself. Off: no plugin page, no entries in the host menu, and no plugin runs for AI or other programs.	Feste Aufgaben für deine Server, die du selbst einrichtest. Aus: keine Plugin-Seite, keine Einträge im Server-Menü, und kein Plugin läuft für die KI oder andere Programme.
+Change	Änderung
+Allowing it for good: Settings, Plugins.	Dauerhaft erlauben: Einstellungen, Plugins.
+New plugin from another device: {va}. Set it up in Settings, Plugins.	Neues Plugin von einem anderen Gerät: {va}. Einrichten unter Einstellungen, Plugins.
+New version of the plugin {va} from another device. Allow it in Settings, Plugins.	Neue Version vom Plugin {va} von einem anderen Gerät. Erlauben unter Einstellungen, Plugins.
+The plugin {va} was removed on another device.	Das Plugin {va} wurde auf einem anderen Gerät entfernt.
+Keep what I allowed for {va}	Meine Freigaben für {va} behalten
+The new version then runs there like the old one did, without asking where you chose Always.	Die neue Version läuft dort dann wie die alte, ohne Nachfrage da, wo du Immer gewählt hast.
+Plugins are synced: it also disappears from your other devices.	Plugins werden gesynct: Es verschwindet auch auf deinen anderen Geräten.
+Sync plugins	Plugins synchronisieren
+Your plugins are the same on all your devices, in their newest version. You allow a plugin on every device yourself. Programs on the PC that a plugin starts do not come along.	Deine Plugins sind auf allen deinen Geräten gleich, in der neuesten Version. Erlauben musst du ein Plugin auf jedem Gerät selbst. Programme auf dem PC, die ein Plugin startet, kommen nicht mit.
+Keeps your hosts, groups, keys, tunnels, snippets, known hosts and plugins the same on all your devices, through a server of your own. Everything is encrypted on your device first. Optional.	Hält Hosts, Gruppen, Schlüssel, Tunnel, Snippets, bekannte Hosts und Plugins auf allen deinen Geräten gleich, über deinen eigenen Server. Alles wird zuerst auf deinem Gerät verschlüsselt. Optional.

@@ -1,0 +1,66 @@
+name: README aktuell halten
+
+# Erneuert die Download-Tabelle (aus dem neuesten Release) und die
+# Screenshot-Galerie (aus docs/screenshots/gallery.json) in der README.md.
+# Auf main und bei jedem neuen Release wird committet. Bei Pull Requests
+# wird nur geprüft, ob die README aktuell ist.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/screenshots/**"
+      - ".github/scripts/update_readme.py"
+      - "README.md"
+  release:
+    types: [published, edited, deleted]
+  pull_request:
+    paths:
+      - "docs/screenshots/**"
+      - ".github/scripts/update_readme.py"
+      - "README.md"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  readme:
+    name: README erzeugen und prüfen
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.head_ref || 'main' }}
+
+      - name: README aus Release und Galerie erzeugen
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 .github/scripts/update_readme.py
+
+      - name: Bei Pull Requests Abweichung melden
+        if: github.event_name == 'pull_request'
+        run: |
+          if ! git diff --quiet -- README.md; then
+            echo "::error file=README.md::README ist nicht aktuell. Bitte .github/scripts/update_readme.py ausführen und committen."
+            git --no-pager diff -- README.md
+            exit 1
+          fi
+          echo "README ist aktuell."
+
+      - name: Änderungen committen (nur auf main)
+        if: github.event_name != 'pull_request'
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Nichts zu tun."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "README: Download-Tabelle und Galerie aktualisiert"
+          git push

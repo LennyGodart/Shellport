@@ -1,0 +1,10 @@
+target
+**/target
+tools/bin
+.cargo
+shots
+dist
+server/data
+server/releases
+server/.env
+*.png

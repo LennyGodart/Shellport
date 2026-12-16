@@ -1,0 +1,44 @@
+name: Sicherheit
+
+# Prüft Abhängigkeiten auf bekannte Lücken und sucht nach versehentlich
+# eingecheckten Geheimnissen (Passwörter, Schlüssel, Tokens).
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"   # jeden Montag 06:00 UTC, auch ohne Änderungen
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    name: Abhängigkeiten auf Sicherheitslücken prüfen
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+      - name: cargo-audit ausführen (RustSec-Datenbank)
+        run: |
+          cargo install cargo-audit --locked
+          cargo audit
+      - name: Mitgelieferte Bibliotheken (vendor/) prüfen
+        # nennt die Upstream-Versionen der Kopien unter vendor/, damit
+        # Meldungen zu ihnen auch hier auftauchen (siehe vendor/README.md)
+        run: cargo audit --file tools/audit-vendored/Cargo.lock
+
+  secrets:
+    name: Nach Geheimnissen suchen (gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0   # ganze Historie prüfen
+      - uses: gitleaks/gitleaks-action@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

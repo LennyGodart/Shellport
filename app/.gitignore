@@ -1,0 +1,35 @@
+# Build-Ausgaben (riesig, werden neu gebaut)
+target/
+**/target/
+
+# Installer & Pakete: gehören in GitHub-Releases, nicht ins Repo
+dist/
+*.exe
+*.msi
+*.deb
+*.rpm
+*.tar.gz
+*.zip
+
+# Lokale Geheimnisse & Server-Daten
+.env
+server/.env
+server/data/
+server/releases/
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Selbst gebaute Hilfswerkzeuge (per cargo build wieder erzeugbar)
+tools/bin/
+tools/dlltool/target/
+
+# Betriebssystem / Editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+
+# Python-Cache
+__pycache__/

@@ -1,0 +1,27 @@
+# Bekannte Sicherheitshinweise, die wir bewusst (vorerst) akzeptieren.
+# Jeder Eintrag braucht einen Grund. Neue, hier nicht gelistete Lücken lassen
+# den Sicherheits-Workflow weiter fehlschlagen.
+#
+# Stand: 17.11.2026, geprüft mit cargo-audit in GitHub Actions.
+
+[advisories]
+ignore = [
+    # russh-cryptovec 0.52.0 (über die eingebettete russh-Version in vendor/russh).
+    # Fix: russh auf >= 0.60.3 bringen. Das ist eine größere Aufgabe, offen.
+    "RUSTSEC-2026-0153",
+
+    # quick-xml 0.30.0 (Quadratische Laufzeit und unbegrenzte Allokation beim
+    # Parsen). Die Version wird von einer Abhängigkeit festgehalten; wir
+    # prüfen bei der nächsten Abhängigkeits-Aktualisierung.
+    "RUSTSEC-2026-0194",
+    "RUSTSEC-2026-0195",
+
+    # crypto-bigint 0.5.5 (Timing-Probleme). Die Version wird von elliptic-curve
+    # über die eingebettete ssh-key-Fassung festgehalten. Fix kommt mit russh-Update.
+    "RUSTSEC-2026-0387",
+
+    # rsa 0.9.x (Marvin-Angriff, Timing bei RSA-Entschlüsselung). Es gibt noch
+    # keine gepatchte Version auf diesem Zweig. Ob Shellport davon betroffen
+    # ist, ist noch nicht geprüft. Beobachten.
+    "RUSTSEC-2023-0071",
+]

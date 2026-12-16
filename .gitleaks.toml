@@ -1,0 +1,18 @@
+# Regeln von gitleaks (siehe .github/workflows/security.yml). Es gelten die Standardregeln, dazu
+# zwei Ausnahmen für Dateien, die keine Geheimnisse enthalten, aber so aussehen können:
+#   - xterm.js: die mitgelieferte, verkleinerte Terminal-Bibliothek der Browser-Seite fürs Teilen
+#   - selftest.js: veröffentlichte Testwerte für SHA-256, HKDF und ChaCha20 (RFC-Beispiele)
+#   - vendor/russh: die frühere Kopie der SSH-Bibliothek (nur noch im Verlauf). Ihre Testdateien
+#     enthalten die öffentlichen Beispiel-Schlüssel aus der Testsuite von russh, keine echten
+title = "Shellport"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Mitgelieferte Bibliothek und veröffentlichte Testwerte"
+paths = [
+  '''(app/)?crates/proto/web/xterm\.js''',
+  '''(app/)?crates/proto/web/selftest\.js''',
+  '''(app/)?vendor/russh/.*''',
+]

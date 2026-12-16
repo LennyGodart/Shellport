@@ -1,0 +1,82 @@
+[
+  {
+    "file": "hosts.png",
+    "title": "Hosts & Gruppen",
+    "text": "Alle Server übersichtlich in Gruppen, mit Tags, Favoriten, zuletzt verbundenen Hosts und einem Punkt, der zeigt, ob der Server antwortet."
+  },
+  {
+    "file": "terminal.png",
+    "title": "Terminal",
+    "text": "Mehrere Tabs, Suche im Verlauf, Links per Strg+Klick und eine schnelle Darstellung."
+  },
+  {
+    "file": "themes.png",
+    "title": "68 Farbschemata",
+    "text": "Hell oder dunkel, mit Vorschau. Wechsel ohne Neustart."
+  },
+  {
+    "file": "sftp.png",
+    "title": "SFTP",
+    "text": "Zwei Fenster, Öffnen per Doppelklick, Ausschneiden, Kopieren und Einfügen. Jede Übertragung zeigt Dauer, Tempo und Restzeit und lässt sich abbrechen."
+  },
+  {
+    "file": "geteilte-ansicht.png",
+    "title": "Mehrere Sitzungen in einem Fenster",
+    "text": "Einen Tab auf ein Terminal ziehen und die Größen an den Kanten ändern."
+  },
+  {
+    "file": "assistent.png",
+    "title": "KI-Assistent",
+    "text": "Lokal mit Ollama oder online (OpenAI, Anthropic, OpenRouter, Groq). Befehle laufen auf deinem Host erst nach deinem OK."
+  },
+  {
+    "file": "freigabe.png",
+    "title": "Du behältst die Kontrolle",
+    "text": "Will deine KI etwas auf einem Server tun, fragt Shellport vorher: welcher Server, welcher Befehl, und ob Administratorrechte im Spiel sind."
+  },
+  {
+    "file": "teilen.png",
+    "title": "Sitzung teilen",
+    "text": "Ein Link, der in jedem Browser aufgeht, Ende-zu-Ende verschlüsselt. Dein Helfer sieht zu oder tippt mit, wenn du es erlaubst."
+  },
+  {
+    "file": "docker.png",
+    "title": "Docker",
+    "text": "Container pro Host ansehen, starten, stoppen und ihre Logs lesen."
+  },
+  {
+    "file": "plugins.png",
+    "title": "Plugins",
+    "text": "Feste Aufgaben für deine Server. Bevor ein Plugin irgendetwas tut, siehst du das ganze Skript und gibst es frei."
+  },
+  {
+    "file": "schnellwechsler.png",
+    "title": "Schnellwechsler",
+    "text": "Strg+K (im Terminal Strg+Umschalt+P): Host, Tab oder Seite tippen, Enter. Favoriten und zuletzt verbundene Hosts sind einen Klick entfernt."
+  },
+  {
+    "file": "port-forwarding.png",
+    "title": "Port-Forwarding",
+    "text": "Tunnel mit Status, automatischem Neuverbinden und Autostart."
+  },
+  {
+    "file": "keychain.png",
+    "title": "Schlüsselbund",
+    "text": "Schlüssel und Identitäten zentral verwaltet, wiederverwendbar auf allen Hosts."
+  },
+  {
+    "file": "funktionen.png",
+    "title": "Alles abschaltbar",
+    "text": "Unter Einstellungen → Funktionen lässt sich vieles einzeln ein- und ausschalten. Dazu eine Suche über alle Einstellungen."
+  },
+  {
+    "file": "server-update.png",
+    "title": "Eigener Server",
+    "text": "Einrichten, aktualisieren und entfernen mit wenigen Klicks, direkt aus Shellport. Updates für deine Geräte kommen von dort."
+  },
+  {
+    "file": "verbindungsfehler.png",
+    "title": "Verständliche Fehler",
+    "text": "Der Weg zum Host, der Schritt, an dem es scheiterte, und was jetzt hilft. Shelly kümmert sich mit dem Schraubenschlüssel um die Bruchstelle."
+  }
+]

@@ -1,0 +1,106 @@
+[package]
+name = "shellport"
+version = "2.4.0"
+edition = "2021"
+description = "Shellport - SSH client with self-hosted, end-to-end encrypted sync"
+license = "MIT"
+default-run = "shellport"
+
+[[bin]]
+name = "shellport"
+path = "src/main.rs"
+
+[workspace]
+members = ["crates/proto", "server"]
+exclude = ["vendor", "tools"]
+resolver = "2"
+
+[dependencies]
+shellport-proto = { path = "crates/proto" }
+
+# window + UI
+eframe = { version = "0.37", default-features = false, features = ["accesskit", "clipboard", "default_fonts", "glow", "links", "persistence"] }
+egui = "0.37"
+image = { version = "0.25", default-features = false, features = ["png", "ico"] }
+rfd = "0.15"
+arboard = { version = "3", default-features = false }
+
+# async + ssh
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "sync", "time", "macros", "fs", "process", "signal"] }
+tokio-util = "0.7"
+# ring for the ciphers (needs a C compiler to build: the Visual Studio
+# Build Tools on Windows, gcc or clang on Linux)
+russh = { version = "0.65", default-features = false, features = ["flate2", "rsa", "ring"] }
+russh-sftp = "2.1"
+vt100 = "0.15"
+portable-pty = "0.9"
+serial2 = "0.2"
+
+# data + crypto
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = { version = "1", features = ["v4"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+argon2 = "0.5"
+chacha20poly1305 = "0.10"
+hkdf = "0.12"
+sha2 = "0.10"
+ed25519-dalek = "3"
+rand = "0.8"
+# the random source ssh-key 0.7 (inside russh) takes for new keys
+getrandom = { version = "0.4", features = ["sys_rng"] }
+base64 = "0.22"
+hex = "0.4"
+zeroize = "1"
+semver = "1"
+# the find bar's regular expressions
+regex = "1"
+# the system's language (German or English window)
+sys-locale = "0.3"
+dirs = "5"
+anyhow = "1"
+
+# http (Windows: schannel through native-tls, no C compiler needed)
+ureq = { version = "2.12", default-features = false, features = ["json", "native-tls"] }
+native-tls = "0.2"
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.52"
+mslnk = "0.1"
+# Windows Hello (fingerprint, face or PIN) to unlock
+windows = { version = "0.58", features = ["Foundation", "Security_Credentials_UI", "Win32_Foundation", "Win32_System_WinRT"] }
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Security_Cryptography",
+    "Win32_System_Console",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_Memory",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+# Linux: windows through X11 or Wayland (their libraries are loaded at run
+# time), and OpenSSL built in, so one program runs on most distributions
+[target.'cfg(target_os = "linux")'.dependencies]
+eframe = { version = "0.37", default-features = false, features = ["x11", "wayland"] }
+winit = { version = "0.30", default-features = false, features = ["rwh_06", "x11", "wayland", "wayland-dlopen"] }
+native-tls = { version = "0.2", features = ["vendored"] }
+
+[patch.crates-io]
+vt100 = { path = "vendor/vt100" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+strip = true
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2

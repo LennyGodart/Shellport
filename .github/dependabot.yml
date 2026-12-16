@@ -1,0 +1,29 @@
+# Dependabot: hält Rust-Abhängigkeiten und GitHub-Actions aktuell.
+# Erstellt automatisch Pull Requests bei neuen Versionen und Sicherheits-Fixes.
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: /app
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      rust-minor-und-patch:
+        update-types: [minor, patch]
+
+  - package-ecosystem: cargo
+    directory: /app/server
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 3
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

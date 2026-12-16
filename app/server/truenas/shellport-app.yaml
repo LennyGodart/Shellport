@@ -1,0 +1,46 @@
+# Shellport sync server as a TrueNAS SCALE app (24.10 or newer).
+#
+# TrueNAS → Apps → Discover Apps → ⋮ (top right) → "Install via YAML",
+# name: shellport, paste this file and replace the invite code (a long
+# random code, e.g. from `openssl rand -hex 16`). Change the port 18080 only
+# when it is taken on the NAS.
+#
+# Data lives in /mnt/tank/shellport (folders data and releases, owned by
+# the apps user 568).
+#
+# The image comes from deploy-truenas.sh (built on your PC, loaded over SSH);
+# TrueNAS must not try to download it, hence pull_policy: never.
+# Full guide: ANLEITUNG-TRUENAS.md
+
+services:
+  shellport:
+    image: shellport-server:latest
+    pull_policy: never
+    container_name: shellport-server
+    restart: unless-stopped
+    # the TrueNAS "apps" user owns the folders below
+    user: "568:568"
+    environment:
+      SHELLPORT_BIND: "0.0.0.0:8080"
+      SHELLPORT_DATA_DIR: /data
+      SHELLPORT_RELEASES_DIR: /releases
+      SHELLPORT_SERVER_NAME: "Shellport Sync (TrueNAS)"
+      # open | invite | closed — switch to closed once your accounts exist
+      SHELLPORT_SIGNUP: invite
+      SHELLPORT_INVITE_CODE: "HIER-EINEN-LANGEN-ZUFAELLIGEN-CODE-EINTRAGEN"
+      # empty = admin commands off
+      SHELLPORT_ADMIN_TOKEN: ""
+      # true only behind a reverse proxy (Nginx Proxy Manager, Traefik, Caddy …)
+      SHELLPORT_TRUST_PROXY: "false"
+      RUST_LOG: info
+    volumes:
+      - /mnt/tank/shellport/data:/data
+      - /mnt/tank/shellport/releases:/releases:ro
+    ports:
+      - "18080:8080"
+    healthcheck:
+      test: ["CMD", "shellport-server", "healthcheck"]
+      interval: 30s
+      timeout: 5s
+      start_period: 10s
+      retries: 3
