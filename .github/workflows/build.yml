@@ -150,14 +150,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Installer aus diesem Lauf
         if: inputs.from_run == ''
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           path: app/dist
           pattern: installer-*
           merge-multiple: true
       - name: Installer aus dem Lauf ${{ inputs.from_run }}
         if: inputs.from_run != ''
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           path: app/dist
           pattern: installer-*
