@@ -95,7 +95,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch' && inputs.release && inputs.from_run == ''
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - name: Setup-exe und MSI
@@ -114,7 +114,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch' && inputs.release && inputs.from_run == ''
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Systempakete (Compiler, Fenster-Bibliotheken, deb- und rpm-Packer)
         run: |
           sudo apt-get update
@@ -147,7 +147,7 @@ jobs:
       contents: write
       actions: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Installer aus diesem Lauf
         if: inputs.from_run == ''
         uses: actions/download-artifact@v4
