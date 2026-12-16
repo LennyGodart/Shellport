@@ -94,7 +94,7 @@ mod tests {
     fn keys_tokens_and_url_passwords_are_hidden() {
         let pem = "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAA\n-----END OPENSSH PRIVATE KEY-----";
         assert!(!redact(pem).contains("b3BlbnNzaC1rZXktdjEAAAAA"));
-        let r = redact("Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.abc.def\nurl=postgres://app:topsecret@db:5432/x\nghp_0123456789abcdefghijklmnopqrstuvwxyz");
+        let r = redact("Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.abc.def\nurl=postgres://app:topsecret@db:5432/x\nghp_0123456789abcdefghijklmnopqrstuvwxyz"); // gitleaks:allow (made-up value for a test)
         assert!(!r.contains("eyJhbGciOiJIUzI1NiJ9"), "{r}");
         assert!(!r.contains("topsecret") && r.contains("postgres://app:[redacted]@db"), "{r}");
         assert!(!r.contains("ghp_0123"), "{r}");

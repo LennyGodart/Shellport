@@ -861,7 +861,7 @@ async fn going_back_to_the_own_network() {
     let host = Arc::new(std::sync::Mutex::new(FakeHost::default()));
     host.lock().unwrap().files.insert(
         "server/.env".into(),
-        b"SHELLPORT_PUBLISH=127.0.0.1:23456\nSHELLPORT_TRUST_PROXY=true\nSHELLPORT_SIGNUP=invite\nSHELLPORT_INVITE_CODE=keepme\nSHELLPORT_ACCESS_KEY=0123456789abcdef0123456789abcdef\n".to_vec(),
+        b"SHELLPORT_PUBLISH=127.0.0.1:23456\nSHELLPORT_TRUST_PROXY=true\nSHELLPORT_SIGNUP=invite\nSHELLPORT_INVITE_CODE=keepme\nSHELLPORT_ACCESS_KEY=0123456789abcdef0123456789abcdef\n".to_vec(), // gitleaks:allow (made-up value for a test)
     );
     let (key, result) = run_mode(host.clone(), crate::server_setup::Mode::Local { port }).await;
     let (address, invite) = result.expect("back to the plain port");

@@ -1,0 +1,3 @@
+# Erfundene Testwerte im ersten Commit (keine echten Schlüssel)
+cbc7fabb5d32b9fbdbe5b9bf4d11c6acab8c7de1:app/src/redact.rs:github-pat:97
+cbc7fabb5d32b9fbdbe5b9bf4d11c6acab8c7de1:app/src/ssh/e2e_tests.rs:generic-api-key:864
